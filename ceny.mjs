@@ -45,7 +45,7 @@ export function obiekty(html, poczatek) {
 /** Nazwa z gazetki do pokazania w apce: bez rozmiaru opakowania i krótka. */
 export const ladna = (n) => {
   const x = n.replace(/\s+/g, ' ').replace(/[,\s]*\b\d+([.,]\d+)?\s?(kg|g|ml|l|szt\.?)$/i, '').trim();
-  const y = x.length <= 48 ? x : x.slice(0, 48).replace(/\s\S*$/, '');
+  const y = x.replace(/ (kg|szt|luzem)$/i, '').length <= 48 ? x.replace(/ (kg|szt|luzem)$/i, '') : x.slice(0, 48).replace(/\s\S*$/, '');
   return y.replace(/^\p{Lu}{4,}/u, (w) => w[0] + w.slice(1).toLowerCase());
 };
 export function kaufland(html, dzis) {
