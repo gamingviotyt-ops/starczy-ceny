@@ -48,7 +48,7 @@
    "siec": "biedronka",
    "produktId": "maslo",
    "gr": 499,
-   "zrodlo": "Gazetka Biedronka, cena poza promocją",
+   "zrodlo": "Gazetka Biedronki od 22.12",
    "data": "2026-12-22"
   },
   {
@@ -363,8 +363,8 @@
    "siec": "biedronka",
    "produktId": "ogorki-konserwowe",
    "gr": 699,
-   "zrodlo": "Porównanie cen KCI Kutno",
-   "data": "2026-12-23"
+   "zrodlo": "Gazetka Biedronki od 22.12",
+   "data": "2026-12-22"
   },
   {
    "siec": "lidl",
@@ -390,9 +390,9 @@
   {
    "siec": "biedronka",
    "produktId": "pomidory",
-   "gr": 679,
-   "zrodlo": "Średnia z gazetek 2026, wskazuje.pl",
-   "data": "2026-06-24"
+   "gr": 2499,
+   "zrodlo": "Gazetka Biedronki od 22.12",
+   "data": "2026-12-22"
   },
   {
    "siec": "lidl",
@@ -454,7 +454,7 @@
    "siec": "biedronka",
    "produktId": "pomarancze",
    "gr": 699,
-   "zrodlo": "Gazetka Biedronka, cena poza promocją",
+   "zrodlo": "Gazetka Biedronki od 22.12",
    "data": "2026-12-22"
   },
   {
@@ -1660,6 +1660,188 @@
    "gr": 2299,
    "zrodlo": "Kaufland, strona sklepu",
    "data": "2026-12-25"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "cola-2l",
+   "gr": 1095,
+   "zrodlo": "Gazetka Biedronki od 22.12",
+   "data": "2026-12-22"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "kawa-jacobs",
+   "gr": 3789,
+   "zrodlo": "Gazetka Biedronki od 22.12",
+   "data": "2026-12-22"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "kakao",
+   "gr": 1299,
+   "zrodlo": "Gazetka Biedronki od 22.12",
+   "data": "2026-12-22"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "cukier-puder",
+   "gr": 249,
+   "zrodlo": "Gazetka Biedronki od 22.12",
+   "data": "2026-12-22"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "soda",
+   "gr": 149,
+   "zrodlo": "Gazetka Biedronki od 22.12",
+   "data": "2026-12-22"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "zelatyna",
+   "gr": 399,
+   "zrodlo": "Gazetka Biedronki od 22.12",
+   "data": "2026-12-22"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "chrzan",
+   "gr": 295,
+   "zrodlo": "Gazetka Biedronki od 22.12",
+   "data": "2026-12-22"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "brzoskwinie",
+   "gr": 775,
+   "zrodlo": "Gazetka Biedronki od 22.12",
+   "data": "2026-12-22"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "groch",
+   "gr": 249,
+   "zrodlo": "Gazetka Biedronki od 22.12",
+   "data": "2026-12-22"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "warzywa-patelnia",
+   "gr": 999,
+   "zrodlo": "Gazetka Biedronki od 22.12",
+   "data": "2026-12-22"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "borowki",
+   "gr": 2299,
+   "zrodlo": "Gazetka Biedronki od 22.12",
+   "data": "2026-12-22"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "redbull",
+   "gr": 649,
+   "zrodlo": "Gazetka Biedronki od 22.12",
+   "data": "2026-12-22"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "ziemniaki",
+   "gr": 199,
+   "zrodlo": "Gazetka Biedronki od 22.12",
+   "data": "2026-12-22"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "papryka",
+   "gr": 1999,
+   "zrodlo": "Gazetka Biedronki od 22.12",
+   "data": "2026-12-22"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "cukinia",
+   "gr": 999,
+   "zrodlo": "Gazetka Biedronki od 22.12",
+   "data": "2026-12-22"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "kiwi",
+   "gr": 249,
+   "zrodlo": "Gazetka Biedronki od 22.12",
+   "data": "2026-12-22"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "awokado",
+   "gr": 699,
+   "zrodlo": "Gazetka Biedronki od 22.12",
+   "data": "2026-12-22"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "winogrona",
+   "gr": 1199,
+   "zrodlo": "Gazetka Biedronki od 22.12",
+   "data": "2026-12-22"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "parowki",
+   "gr": 599,
+   "zrodlo": "Gazetka Biedronki od 22.12",
+   "data": "2026-12-22"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "olej-1l",
+   "gr": 679,
+   "zrodlo": "Gazetka Biedronki od 22.12",
+   "data": "2026-12-22"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "fasola",
+   "gr": 799,
+   "zrodlo": "Gazetka Biedronki od 22.12",
+   "data": "2026-12-22"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "pepsi",
+   "gr": 799,
+   "zrodlo": "Gazetka Biedronki od 22.12",
+   "data": "2026-12-22"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "sok-jablkowy",
+   "gr": 379,
+   "zrodlo": "Gazetka Biedronki od 22.12",
+   "data": "2026-12-22"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "lipton",
+   "gr": 599,
+   "zrodlo": "Gazetka Biedronki od 22.12",
+   "data": "2026-12-22"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "oshee",
+   "gr": 399,
+   "zrodlo": "Gazetka Biedronki od 22.12",
+   "data": "2026-12-22"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "kawa-rozpuszczalna",
+   "gr": 3699,
+   "zrodlo": "Gazetka Biedronki od 22.12",
+   "data": "2026-12-22"
   }
  ],
  "promocje": [
