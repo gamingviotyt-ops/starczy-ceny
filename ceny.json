@@ -81,20 +81,6 @@
   },
   {
    "siec": "lidl",
-   "produktId": "twarog",
-   "gr": 449,
-   "zrodlo": "Średnia z gazetek 2026, wskazuje.pl",
-   "data": "2026-06-24"
-  },
-  {
-   "siec": "biedronka",
-   "produktId": "twarog",
-   "gr": 399,
-   "zrodlo": "Średnia z gazetek 2026, wskazuje.pl",
-   "data": "2026-06-24"
-  },
-  {
-   "siec": "lidl",
    "produktId": "twarog-sernikowy",
    "gr": 979,
    "zrodlo": "Porównanie cen KCI Kutno",
@@ -169,20 +155,6 @@
    "gr": 399,
    "zrodlo": "Gazetka Lidla, stałe ceny",
    "data": "2026-12-25"
-  },
-  {
-   "siec": "lidl",
-   "produktId": "chleb",
-   "gr": 399,
-   "zrodlo": "Średnia z gazetek 2026, wskazuje.pl",
-   "data": "2026-06-24"
-  },
-  {
-   "siec": "biedronka",
-   "produktId": "chleb",
-   "gr": 449,
-   "zrodlo": "Średnia z gazetek 2026, wskazuje.pl",
-   "data": "2026-06-24"
   },
   {
    "siec": "lidl",
@@ -381,46 +353,11 @@
    "data": "2026-12-23"
   },
   {
-   "siec": "lidl",
-   "produktId": "pomidory",
-   "gr": 749,
-   "zrodlo": "Średnia z gazetek 2026, wskazuje.pl",
-   "data": "2026-06-24"
-  },
-  {
    "siec": "biedronka",
    "produktId": "pomidory",
    "gr": 2499,
    "zrodlo": "Gazetka Biedronki od 22.12",
    "data": "2026-12-22"
-  },
-  {
-   "siec": "lidl",
-   "produktId": "ogorek",
-   "gr": 599,
-   "zrodlo": "Średnia z gazetek 2026, wskazuje.pl",
-   "data": "2026-06-24"
-  },
-  {
-   "siec": "biedronka",
-   "produktId": "ogorek",
-   "gr": 529,
-   "zrodlo": "Średnia z gazetek 2026, wskazuje.pl",
-   "data": "2026-06-24"
-  },
-  {
-   "siec": "lidl",
-   "produktId": "cebula",
-   "gr": 249,
-   "zrodlo": "Średnia z gazetek 2026, wskazuje.pl",
-   "data": "2026-06-24"
-  },
-  {
-   "siec": "biedronka",
-   "produktId": "cebula",
-   "gr": 199,
-   "zrodlo": "Średnia z gazetek 2026, wskazuje.pl",
-   "data": "2026-06-24"
   },
   {
    "siec": "lidl",
@@ -647,188 +584,6 @@
    "data": "2026-12-25"
   },
   {
-   "siec": "auchan",
-   "produktId": "olej-1l",
-   "gr": 599,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "ryz-1kg",
-   "gr": 399,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "sol",
-   "gr": 256,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "pieprz",
-   "gr": 129,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "bulka-tarta",
-   "gr": 429,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "chleb-tostowy",
-   "gr": 398,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "drozdze",
-   "gr": 99,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "kasza-jeczmienna",
-   "gr": 259,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "kasza-gryczana",
-   "gr": 578,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "platki-owsiane",
-   "gr": 289,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "jogurt-grecki",
-   "gr": 298,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "jogurt-owocowy",
-   "gr": 209,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "serek-wiejski",
-   "gr": 298,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "maslanka",
-   "gr": 219,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "mozzarella",
-   "gr": 345,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "gouda-150",
-   "gr": 448,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "musztarda",
-   "gr": 199,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "passata",
-   "gr": 655,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "kukurydza",
-   "gr": 329,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "groszek",
-   "gr": 265,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "tunczyk",
-   "gr": 488,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "kapusta-kiszona",
-   "gr": 339,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "frytki",
-   "gr": 694,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "paluszki",
-   "gr": 399,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "czekolada",
-   "gr": 499,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "kawa-rozpuszczalna",
-   "gr": 3698,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
    "siec": "kaufland",
    "produktId": "kawa-rozpuszczalna",
    "gr": 3699,
@@ -843,38 +598,10 @@
    "data": "2026-12-25"
   },
   {
-   "siec": "auchan",
-   "produktId": "mielone",
-   "gr": 1419,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "mielone-wolowe",
-   "gr": 2299,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "udka",
-   "gr": 1498,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
    "siec": "kaufland",
    "produktId": "udka",
    "gr": 1199,
    "zrodlo": "Kaufland, strona sklepu",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "skrzydelka",
-   "gr": 798,
-   "zrodlo": "Auchan, sklep internetowy",
    "data": "2026-12-25"
   },
   {
@@ -885,52 +612,10 @@
    "data": "2026-12-25"
   },
   {
-   "siec": "auchan",
-   "produktId": "slaska",
-   "gr": 1363,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "kabanosy",
-   "gr": 1199,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "cytryny",
-   "gr": 498,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
    "siec": "kaufland",
    "produktId": "cytryny",
    "gr": 599,
    "zrodlo": "Kaufland, strona sklepu",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "kiwi",
-   "gr": 198,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "gruszki",
-   "gr": 598,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "winogrona",
-   "gr": 1199,
-   "zrodlo": "Auchan, sklep internetowy",
    "data": "2026-12-25"
   },
   {
@@ -955,13 +640,6 @@
    "data": "2026-12-25"
   },
   {
-   "siec": "auchan",
-   "produktId": "buraki",
-   "gr": 249,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
    "siec": "dino",
    "produktId": "buraki",
    "gr": 249,
@@ -969,59 +647,10 @@
    "data": "2026-12-25"
   },
   {
-   "siec": "auchan",
-   "produktId": "brokul",
-   "gr": 598,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "czosnek",
-   "gr": 198,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "salata",
-   "gr": 598,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "pieczarki",
-   "gr": 499,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "cukinia",
-   "gr": 898,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "por",
-   "gr": 579,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
    "siec": "dino",
    "produktId": "por",
    "gr": 499,
    "zrodlo": "Dino, strona sklepu",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "kapusta-pekinska",
-   "gr": 498,
-   "zrodlo": "Auchan, sklep internetowy",
    "data": "2026-12-25"
   },
   {
@@ -1029,286 +658,6 @@
    "produktId": "kapusta-wloska",
    "gr": 499,
    "zrodlo": "Dino, strona sklepu",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "kapusta-biala",
-   "gr": 229,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "plyn-do-naczyn",
-   "gr": 526,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "tabletki-zmywarka",
-   "gr": 729,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "zel-pod-prysznic",
-   "gr": 799,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "mydlo-w-plynie",
-   "gr": 898,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "pasta-do-zebow",
-   "gr": 1269,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "worki",
-   "gr": 349,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "proszek",
-   "gr": 1899,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "mleko",
-   "gr": 248,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "maslo",
-   "gr": 498,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "smietana",
-   "gr": 488,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "jajka",
-   "gr": 998,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "twarog",
-   "gr": 365,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "jogurt-naturalny",
-   "gr": 249,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "gouda-500",
-   "gr": 1198,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "edam-150",
-   "gr": 448,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "chleb",
-   "gr": 439,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "bulka",
-   "gr": 34,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "maka-luksusowa",
-   "gr": 209,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "cukier",
-   "gr": 198,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "spaghetti",
-   "gr": 448,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "olej",
-   "gr": 1797,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "cola",
-   "gr": 898,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "woda",
-   "gr": 98,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "herbata",
-   "gr": 579,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "papier-toaletowy",
-   "gr": 648,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "sok-pomaranczowy",
-   "gr": 478,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "ketchup-kotlin",
-   "gr": 579,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "pomidory",
-   "gr": 1798,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "papryka",
-   "gr": 1948,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "filet-kurczak",
-   "gr": 2798,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "pomarancze",
-   "gr": 899,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "mandarynki",
-   "gr": 898,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "jablka",
-   "gr": 399,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "banany",
-   "gr": 598,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "marchew",
-   "gr": 289,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "ziemniaki",
-   "gr": 325,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "cebula",
-   "gr": 298,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "schab",
-   "gr": 1594,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "szynka-wieprzowa",
-   "gr": 1698,
-   "zrodlo": "Auchan, sklep internetowy",
    "data": "2026-12-25"
   },
   {
@@ -1491,20 +840,6 @@
    "produktId": "camembert",
    "gr": 699,
    "zrodlo": "Kaufland, strona sklepu",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "feta",
-   "gr": 1739,
-   "zrodlo": "Auchan, sklep internetowy",
-   "data": "2026-12-25"
-  },
-  {
-   "siec": "auchan",
-   "produktId": "fasola",
-   "gr": 599,
-   "zrodlo": "Auchan, sklep internetowy",
    "data": "2026-12-25"
   },
   {

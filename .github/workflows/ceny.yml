@@ -11,7 +11,7 @@ concurrency: ceny
 jobs:
   ceny:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 30
     steps:
       - id: pora
         env:
@@ -22,10 +22,13 @@ jobs:
       - if: steps.pora.outputs.tak
         uses: actions/checkout@v5
       - if: steps.pora.outputs.tak
+        continue-on-error: true
+        run: pip install -q rapidocr-onnxruntime==1.4.4 && python3 biedronka.py
+      - if: steps.pora.outputs.tak
         run: node --max-http-header-size=131072 ceny.mjs
       - if: always() && steps.pora.outputs.tak
         run: |
           git config user.name "Starczy ceny"
           git config user.email "actions@users.noreply.github.com"
-          git add ceny.json
+          git add ceny.json biedronka.json
           git diff --cached --quiet || { git commit -m "Ceny $(TZ=Europe/Warsaw date +%F)"; git push; }

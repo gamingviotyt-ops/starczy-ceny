@@ -1,5 +1,5 @@
 // Nocne sprawdzanie cen. Działa sam na GitHubie, bez kluczy i bez AI.
-// Czyta oficjalne strony Kauflandu i Dino, poprawia ceny.json. Apka pobiera ten plik przy otwarciu.
+// Czyta oficjalne strony Kauflandu, Lidla i Dino oraz to, co biedronka.py wyczytał z gazetki, i poprawia ceny.json. Apka pobiera ten plik przy otwarciu.
 import { readFile, writeFile } from 'node:fs/promises';
 import { pathToFileURL } from 'node:url';
 
@@ -22,6 +22,7 @@ const REGULY = [
   ['twarog-sernikowy', /^twaróg sernikowy/i, /1 ?kg/], ['tymbark', /tymbark aseptic/i, /2 ?l/], ['kapusta-wloska', /^kapusta włoska/i, KG], ['cukier', /^cukier biały/i, /1 ?kg/],
   ['camembert', /ser camembert/i, /120 g/], ['poledwiczka', /^polędwiczka wieprzowa/i, KG], ['pasztet', /^pasztet drobiowy firmowy/i, /131 ?g/], ['metka', /^metka cebulowa/i, /200 ?g/], ['pierogi-500', /^pierogi ruskie/i, /500 ?g/], ['lody', /^lody .*śmietankowe/i, /1 ?l$/],
   ['ciasto-francuskie', /ciasto francuskie/i, /375 g/], ['tortilla', /tortilla/i, /250 g/], ['oreo', /^oreo ciastka/i, /157/], ['ciastka', /^krakuski/i, /201|200/], ['baton', /^(3bit|baton snickers)/i, /46 g|37 - 51 g/], ['chipsy', /^doritos/i, /180 g/], ['prazynki', /peppies/i, /100 ?g/],
+  ['chleb', /^chleb typu włoskiego/i, /500 g/], ['mleko', /^piątnica mleko pełne/i, /^1 ?l/], ['czekolada', /^wawel czekolada/i, /100/], ['jogurt-naturalny', /jogurt naturalny/i, /(370|400) g/], ['tunczyk', /^graal tuńczyk/i, /170 g/],
   ['pepsi', /^pepsi.*napój gazowany/i, /^2 l/], ['woda-gazowana', /^woda gaz\. mineral/i, /1,5 ?l/], ['inka', /^inka/i, /150 g/], ['szampon', /szampon do włosów/i, /400 ml/], ['mydlo-kostka', /mydło w kostce/i, /90 g/], ['pasta-blendamed', /blend-a-med/i, /75 ml/], ['karma-kot', /^whiskas/i, /12 x 85/], ['karma-pies', /^pedigree karma/i, /12 x 100/],
 ];
 export const dopasuj = (nazwa, opak) => REGULY.find(([, n, o]) => n.test(nazwa) && o.test(opak))?.[0] ?? null;
@@ -128,6 +129,7 @@ export function polacz(stare, nowe, dzis) {
   for (const c of nowe.ceny) {
     if (c.gr < 20 || c.gr > 20_000) continue;
     const byla = ceny.get(klucz(c));
+    if (byla && c.data < byla.data) continue; // starsza gazetka nie nadpisuje nowszej ceny
     const skok = byla && Math.abs(c.gr - byla.gr) > byla.gr * 0.4;
     if (skok && stare.podejrzane?.[klucz(c)] !== c.gr) { podejrzane[klucz(c)] = c.gr; continue; }
     if (!byla || byla.gr !== c.gr) zmian++;
@@ -135,13 +137,20 @@ export function polacz(stare, nowe, dzis) {
   }
   const kp = (p) => `${klucz(p)}|${p.warunek}|${p.od}|${p.do}`;
   const promocje = new Map([...stare.promocje, ...nowe.promocje].filter((p) => p.do >= dzis && p.gr >= 20).map((p) => [kp(p), p]));
-  return { wynik: { wersja: 1, sprawdzone: dzis, ceny: [...ceny.values()], promocje: [...promocje.values()], podejrzane }, zmian };
+  return { wynik: { wersja: 1, sprawdzone: dzis, ...(stare.kursy ? { kursy: stare.kursy } : {}), ceny: [...ceny.values()].filter((c) => (Date.parse(dzis) - Date.parse(c.data)) / 864e5 <= 120), promocje: [...promocje.values()], podejrzane }, zmian };
 }
 
 async function pobierz(url) {
   const r = await fetch(url, { headers: { 'user-agent': 'Starczy/1.0 (nocne sprawdzanie cen, raz na dobe)', 'accept-language': 'pl' }, signal: AbortSignal.timeout(60_000) });
   if (!r.ok) throw new Error(`HTTP ${r.status}`);
   return r.text();
+}
+/** Kursy walut i cena złota z NBP. Darmowe i bez klucza. */
+export function kursyNBP(tabela, zloto) {
+  const t = tabela?.[0], z = zloto?.[0];
+  const w = Object.fromEntries((t?.rates ?? []).filter((r) => ['EUR', 'USD', 'CHF', 'GBP'].includes(r.code)).map((r) => [r.code, r.mid]));
+  if (Object.keys(w).length !== 4 || !(z?.cena > 50)) throw new Error('NBP oddał niepełne dane');
+  return { dzien: t.effectiveDate, ...w, zloto: z.cena };
 }
 const SKLEPY = [
   ['Kaufland', 20, async (dzis) => kaufland(await pobierz('https://sklep.kaufland.pl/oferta/przeglad.html'), dzis)],
@@ -165,6 +174,12 @@ async function noc() {
       for (const c of w.ceny) if (znane.get(klucz(c)) !== c.gr) console.log(`  zmiana ${c.produktId}: ${znane.get(klucz(c)) ?? 'brak'} -> ${c.gr}`);
     } catch (e) { console.log(`::warning::${nazwa}: nie udało się (${e.message}${e.cause ? `, ${e.cause.code ?? e.cause.message}` : ''}). Zostają poprzednie ceny.`); }
   }
+  try {
+    const b = JSON.parse(await readFile(new URL('./biedronka.json', import.meta.url), 'utf8'));
+    nowe.ceny.push(...b.ceny); console.log(`Biedronka: cen z gazetek ${b.ceny.length}`);
+  } catch (e) { console.log(`::warning::Biedronka: ${e.message}`); }
+  try { stare.kursy = kursyNBP(JSON.parse(await pobierz('https://api.nbp.pl/api/exchangerates/tables/A?format=json')), JSON.parse(await pobierz('https://api.nbp.pl/api/cenyzlota?format=json'))); console.log('Kursy NBP z', stare.kursy.dzien); }
+  catch (e) { console.log(`::warning::NBP: ${e.message}. Zostają poprzednie kursy.`); }
   const { wynik, zmian } = polacz(stare, nowe, dzis);
   if (!udane) { wynik.sprawdzone = stare.sprawdzone; process.exitCode = 1; }
   await writeFile(plik, JSON.stringify(wynik, null, 1) + '\n');
