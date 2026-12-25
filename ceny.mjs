@@ -89,19 +89,19 @@ const LIDL = [
 export function lidl(gazetka, dzis, znane = new Map()) {
   const ceny = [];
   if (!(gazetka.offerStartDate <= dzis && dzis <= gazetka.offerEndDate)) return { ofert: 0, ceny, promocje: [] };
-  const strony = (gazetka.pages ?? []).map((x) => ({ t: x.keyWords ?? '', l: [...new Set(((x.keyWords ?? '').match(/(?<![\d,.%-])\d{2,5}(?=\*|\s|$)/g) ?? []).map(Number))] }));
+  const strony = (gazetka.pages ?? []).map((x) => ({ t: x.keyWords ?? '', l: [...new Set(((x.keyWords ?? '').match(/(?<![\d,.%-])\d{2,5}(?=\*|\s|$)/g) ?? []).map(Number))], stare: new Set(((x.keyWords ?? '').match(/\d{2,5}(?=\*)/g) ?? []).map(Number)) })); // gwiazdka = dawna cena
   for (const [id, slowa, kg] of LIDL) {
     const byla = znane.get(`lidl|${id}`);
-    const kand = new Set(); let obnizka = false, jest = false;
-    for (const { t, l } of strony) {
+    const kand = new Set(); let jest = false;
+    for (const { t, l, stare } of strony) {
       if (!slowa.test(t)) continue;
-      if (l.includes(byla)) jest = true;
+      if (l.includes(byla) && !stare.has(byla)) jest = true;
       if (!kg) continue;
       // Sery i batoniki mają czasem cenę za 100 g zamiast za kilogram.
-      for (const c of l) if (c >= 99 && c <= 6000 && c % 10 === 9 && l.some((u) => u !== c && (Math.abs(u - c / kg) <= 1 || (c / kg > 2000 && Math.abs(u - c / kg / 10) <= 0.6)))) { kand.add(c); obnizka ||= /nowa regularna/i.test(t); }
+      for (const c of l) if (!stare.has(c) && c >= 99 && c <= 6000 && c % 10 === 9 && l.some((u) => u !== c && (Math.abs(u - c / kg) <= 1 || (c / kg > 2000 && Math.abs(u - c / kg / 10) <= 0.6)))) kand.add(c);
     }
-    const k = [...kand].sort((a, b) => a - b);
-    const nowa = obnizka && k.length === 2 ? k[0] : k.length === 1 ? k[0] : (jest && (!kg || k.includes(byla)) && !(obnizka && k[0] < byla)) ? byla : 0;
+    // Kilka pasujących cen: zostaje znana, jeśli jest wśród nich. Inaczej wolimy nic nie zmieniać.
+    const nowa = kand.size === 1 ? [...kand][0] : jest && (!kg || kand.has(byla)) ? byla : 0;
     if (nowa) ceny.push({ siec: 'lidl', produktId: id, gr: nowa, zrodlo: 'Gazetka Lidla, stałe ceny', data: dzis });
   }
   return { ofert: strony.filter((x) => x.l.length).length, ceny, promocje: [] };
@@ -163,7 +163,7 @@ async function noc() {
       nowe.ceny.push(...w.ceny); nowe.promocje.push(...w.promocje); udane++;
       console.log(`${nazwa}: ${w.ofert} ofert, trafionych cen ${w.ceny.length}, promocji ${w.promocje.length}`);
       for (const c of w.ceny) if (znane.get(klucz(c)) !== c.gr) console.log(`  zmiana ${c.produktId}: ${znane.get(klucz(c)) ?? 'brak'} -> ${c.gr}`);
-    } catch (e) { console.log(`::warning::${nazwa}: nie udało się (${e.message}). Zostają poprzednie ceny.`); }
+    } catch (e) { console.log(`::warning::${nazwa}: nie udało się (${e.message}${e.cause ? `, ${e.cause.code ?? e.cause.message}` : ''}). Zostają poprzednie ceny.`); }
   }
   const { wynik, zmian } = polacz(stare, nowe, dzis);
   if (!udane) { wynik.sprawdzone = stare.sprawdzone; process.exitCode = 1; }

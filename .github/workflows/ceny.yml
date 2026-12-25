@@ -22,7 +22,7 @@ jobs:
       - if: steps.pora.outputs.tak
         uses: actions/checkout@v5
       - if: steps.pora.outputs.tak
-        run: node ceny.mjs
+        run: node --max-http-header-size=131072 ceny.mjs
       - if: always() && steps.pora.outputs.tak
         run: |
           git config user.name "Starczy ceny"
