@@ -1,5 +1,7 @@
 {
- "przeczytane": [],
+ "przeczytane": [
+  "/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12"
+ ],
  "ceny": [
   {
    "siec": "biedronka",
@@ -157,6 +159,13 @@
   },
   {
    "siec": "biedronka",
+   "produktId": "salatka-gotowa",
+   "gr": 939,
+   "zrodlo": "Gazetka Biedronki od 22.12",
+   "data": "2026-12-22"
+  },
+  {
+   "siec": "biedronka",
    "produktId": "schab",
    "gr": 1595,
    "zrodlo": "Gazetka Biedronki od 22.12",
@@ -166,6 +175,13 @@
    "siec": "biedronka",
    "produktId": "soda",
    "gr": 149,
+   "zrodlo": "Gazetka Biedronki od 22.12",
+   "data": "2026-12-22"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "sushi",
+   "gr": 1049,
    "zrodlo": "Gazetka Biedronki od 22.12",
    "data": "2026-12-22"
   },

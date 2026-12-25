@@ -1283,6 +1283,244 @@
    "gr": 899,
    "zrodlo": "Gazetka Lidla, stałe ceny",
    "data": "2026-12-25"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "mini-pizza",
+   "gr": 1099,
+   "zrodlo": "Kaufland, strona sklepu",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "bagietka",
+   "gr": 379,
+   "zrodlo": "Kaufland, strona sklepu",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "sajgonki",
+   "gr": 619,
+   "zrodlo": "Kaufland, strona sklepu",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "kebab",
+   "gr": 1299,
+   "zrodlo": "Kaufland, strona sklepu",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "zapiekanka",
+   "gr": 749,
+   "zrodlo": "Kaufland, strona sklepu",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "hot-dog",
+   "gr": 299,
+   "zrodlo": "Kaufland, strona sklepu",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "dino",
+   "produktId": "danie-chinskie",
+   "gr": 1199,
+   "zrodlo": "Dino, strona sklepu",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "dino",
+   "produktId": "paczek",
+   "gr": 99,
+   "zrodlo": "Dino, strona sklepu",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "zabka",
+   "produktId": "hot-dog",
+   "gr": 750,
+   "zrodlo": "Gazetka Żabki od 16.12",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "zabka",
+   "produktId": "hot-dog-max",
+   "gr": 950,
+   "zrodlo": "Gazetka Żabki od 16.12",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "zabka",
+   "produktId": "burger",
+   "gr": 999,
+   "zrodlo": "Gazetka Żabki od 16.12",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "zabka",
+   "produktId": "frytki-porcja",
+   "gr": 799,
+   "zrodlo": "Gazetka Żabki od 16.12",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "zabka",
+   "produktId": "zapiekanka",
+   "gr": 1150,
+   "zrodlo": "Gazetka Żabki od 16.12",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "zabka",
+   "produktId": "kawa-na-wynos",
+   "gr": 950,
+   "zrodlo": "Gazetka Żabki od 16.12",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "zabka",
+   "produktId": "cynamonka",
+   "gr": 399,
+   "zrodlo": "Gazetka Żabki od 16.12",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "zabka",
+   "produktId": "cola-05",
+   "gr": 699,
+   "zrodlo": "Gazetka Żabki od 16.12",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "zabka",
+   "produktId": "cola-033",
+   "gr": 560,
+   "zrodlo": "Gazetka Żabki od 16.12",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "zabka",
+   "produktId": "pepsi-05",
+   "gr": 599,
+   "zrodlo": "Gazetka Żabki od 16.12",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "zabka",
+   "produktId": "lipton-05",
+   "gr": 560,
+   "zrodlo": "Gazetka Żabki od 16.12",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "zabka",
+   "produktId": "prince-polo",
+   "gr": 340,
+   "zrodlo": "Gazetka Żabki od 16.12",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "zabka",
+   "produktId": "rogal-7days",
+   "gr": 350,
+   "zrodlo": "Gazetka Żabki od 16.12",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "zabka",
+   "produktId": "baton",
+   "gr": 550,
+   "zrodlo": "Gazetka Żabki od 16.12",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "zabka",
+   "produktId": "pizza-ciepla",
+   "gr": 2499,
+   "zrodlo": "Gazetka Żabki od 16.12",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "zabka",
+   "produktId": "bagietka-kanapka",
+   "gr": 1299,
+   "zrodlo": "Gazetka Żabki od 16.12",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "zabka",
+   "produktId": "kanapka",
+   "gr": 1299,
+   "zrodlo": "Gazetka Żabki od 16.12",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "zabka",
+   "produktId": "bajgiel",
+   "gr": 1299,
+   "zrodlo": "Gazetka Żabki od 16.12",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "zabka",
+   "produktId": "donut",
+   "gr": 450,
+   "zrodlo": "Gazetka Żabki od 16.12",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "zabka",
+   "produktId": "croissant",
+   "gr": 199,
+   "zrodlo": "Gazetka Żabki od 16.12",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "zabka",
+   "produktId": "bulka",
+   "gr": 69,
+   "zrodlo": "Gazetka Żabki od 16.12",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "zabka",
+   "produktId": "banany",
+   "gr": 799,
+   "zrodlo": "Gazetka Żabki od 16.12",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "zabka",
+   "produktId": "parowki",
+   "gr": 799,
+   "zrodlo": "Gazetka Żabki od 16.12",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "zabka",
+   "produktId": "chleb",
+   "gr": 450,
+   "zrodlo": "Gazetka Żabki od 16.12",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "salatka-gotowa",
+   "gr": 939,
+   "zrodlo": "Gazetka Biedronki od 22.12",
+   "data": "2026-12-22"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "sushi",
+   "gr": 1049,
+   "zrodlo": "Gazetka Biedronki od 22.12",
+   "data": "2026-12-22"
   }
  ],
  "promocje": [
@@ -1672,6 +1910,87 @@
    "zrodlo": "Kaufland, oferta 28.12 do 31.12",
    "od": "2026-12-28",
    "do": "2026-12-31"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "mini-pizza",
+   "gr": 699,
+   "warunek": "",
+   "zrodlo": "Kaufland, oferta 28.12 do 31.12",
+   "od": "2026-12-28",
+   "do": "2026-12-31"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "bagietka",
+   "gr": 299,
+   "warunek": "",
+   "zrodlo": "Kaufland, oferta 28.12 do 31.12",
+   "od": "2026-12-28",
+   "do": "2026-12-31"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "sajgonki",
+   "gr": 549,
+   "warunek": "",
+   "zrodlo": "Kaufland, oferta 28.12 do 31.12",
+   "od": "2026-12-28",
+   "do": "2026-12-31"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "kebab",
+   "gr": 1099,
+   "warunek": "",
+   "zrodlo": "Kaufland, oferta 28.12 do 31.12",
+   "od": "2026-12-28",
+   "do": "2026-12-31"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "ramen",
+   "gr": 1699,
+   "warunek": "",
+   "zrodlo": "Kaufland, oferta 28.12 do 31.12",
+   "od": "2026-12-28",
+   "do": "2026-12-31"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "zapiekanka",
+   "gr": 499,
+   "warunek": "",
+   "zrodlo": "Kaufland, oferta 28.12 do 31.12",
+   "od": "2026-12-28",
+   "do": "2026-12-31"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "hot-dog",
+   "gr": 199,
+   "warunek": "",
+   "zrodlo": "Kaufland, oferta 28.12 do 31.12",
+   "od": "2026-12-28",
+   "do": "2026-12-31"
+  },
+  {
+   "siec": "zabka",
+   "produktId": "panini",
+   "gr": 799,
+   "warunek": "pn-pt od 6 do 10",
+   "zrodlo": "Gazetka Żabki od 16.12",
+   "od": "2026-12-16",
+   "do": "2026-12-29"
+  },
+  {
+   "siec": "zabka",
+   "produktId": "tost",
+   "gr": 799,
+   "warunek": "pn-pt od 6 do 10",
+   "zrodlo": "Gazetka Żabki od 16.12",
+   "od": "2026-12-16",
+   "do": "2026-12-29"
   }
  ],
  "podejrzane": {}
