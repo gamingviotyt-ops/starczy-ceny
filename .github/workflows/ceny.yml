@@ -20,7 +20,7 @@ jobs:
           przes=$(TZ=Europe/Warsaw date +%z)
           if [ -z "$CRON" ] || { [ "$przes" = "+0100" ] && [ "$CRON" = "0 23 * * *" ]; } || { [ "$przes" = "+0200" ] && [ "$CRON" = "0 22 * * *" ]; }; then echo "tak=1" >> "$GITHUB_OUTPUT"; fi
       - if: steps.pora.outputs.tak
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
       - if: steps.pora.outputs.tak
         run: node ceny.mjs
       - if: always() && steps.pora.outputs.tak
