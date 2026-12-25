@@ -1,6 +1,14 @@
 {
  "wersja": 1,
  "sprawdzone": "2026-12-25",
+ "kursy": {
+  "dzien": "2026-12-23",
+  "USD": 4.1542,
+  "EUR": 4.4388,
+  "CHF": 4.7951,
+  "GBP": 5.3042,
+  "zloto": 476.9
+ },
  "ceny": [
   {
    "siec": "lidl",
@@ -398,14 +406,14 @@
    "siec": "biedronka",
    "produktId": "schab",
    "gr": 1595,
-   "zrodlo": "Gazetka Biedronka, cena poza promocją",
+   "zrodlo": "Gazetka Biedronki od 22.12",
    "data": "2026-12-22"
   },
   {
    "siec": "biedronka",
    "produktId": "szynka-wieprzowa",
    "gr": 1549,
-   "zrodlo": "Gazetka Biedronka, cena poza promocją",
+   "zrodlo": "Gazetka Biedronki od 22.12",
    "data": "2026-12-22"
   },
   {
@@ -1177,6 +1185,62 @@
    "gr": 3699,
    "zrodlo": "Gazetka Biedronki od 22.12",
    "data": "2026-12-22"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "mleko",
+   "gr": 619,
+   "zrodlo": "Kaufland, strona sklepu",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "jogurt-naturalny",
+   "gr": 399,
+   "zrodlo": "Kaufland, strona sklepu",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "tunczyk",
+   "gr": 1099,
+   "zrodlo": "Kaufland, strona sklepu",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "chleb",
+   "gr": 449,
+   "zrodlo": "Kaufland, strona sklepu",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "czekolada",
+   "gr": 649,
+   "zrodlo": "Kaufland, strona sklepu",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "karma-pies",
+   "gr": 1299,
+   "zrodlo": "Gazetka Biedronki od 22.12",
+   "data": "2026-12-22"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "kukurydza",
+   "gr": 399,
+   "zrodlo": "Gazetka Biedronki od 22.12",
+   "data": "2026-12-22"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "woda",
+   "gr": 289,
+   "zrodlo": "Gazetka Biedronki od 22.12",
+   "data": "2026-12-22"
   }
  ],
  "promocje": [
@@ -1521,7 +1585,54 @@
    "zrodlo": "Kaufland, oferta 28.12 do 31.12",
    "od": "2026-12-28",
    "do": "2026-12-31"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "mleko",
+   "gr": 469,
+   "warunek": "",
+   "zrodlo": "Kaufland, oferta 28.12 do 31.12",
+   "od": "2026-12-28",
+   "do": "2026-12-31"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "jogurt-naturalny",
+   "gr": 299,
+   "warunek": "",
+   "zrodlo": "Kaufland, oferta 28.12 do 31.12",
+   "od": "2026-12-28",
+   "do": "2026-12-31"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "tunczyk",
+   "gr": 699,
+   "warunek": "",
+   "zrodlo": "Kaufland, oferta 28.12 do 31.12",
+   "od": "2026-12-28",
+   "do": "2026-12-31"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "chleb",
+   "gr": 349,
+   "warunek": "",
+   "zrodlo": "Kaufland, oferta 28.12 do 31.12",
+   "od": "2026-12-28",
+   "do": "2026-12-31"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "czekolada",
+   "gr": 449,
+   "warunek": "",
+   "zrodlo": "Kaufland, oferta 28.12 do 31.12",
+   "od": "2026-12-28",
+   "do": "2026-12-31"
   }
  ],
- "podejrzane": {}
+ "podejrzane": {
+  "dino|mandarynki": 579
+ }
 }
