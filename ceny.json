@@ -1248,6 +1248,34 @@
    "gr": 399,
    "zrodlo": "Gazetka Biedronki od 22.12",
    "data": "2026-12-22"
+  },
+  {
+   "siec": "dino",
+   "produktId": "sok-jablkowy",
+   "gr": 249,
+   "zrodlo": "Dino, strona sklepu",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "dino",
+   "produktId": "mleko",
+   "gr": 449,
+   "zrodlo": "Dino, strona sklepu",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "dino",
+   "produktId": "salata",
+   "gr": 599,
+   "zrodlo": "Dino, strona sklepu",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "dino",
+   "produktId": "napoj-migdalowy",
+   "gr": 499,
+   "zrodlo": "Dino, strona sklepu",
+   "data": "2026-12-25"
   }
  ],
  "promocje": [
