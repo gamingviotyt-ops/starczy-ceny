@@ -57,7 +57,8 @@
    "produktId": "maslo",
    "gr": 499,
    "zrodlo": "Gazetka Biedronki od 22.12",
-   "data": "2026-12-22"
+   "data": "2026-12-22",
+   "co": "Mleczna Dolina"
   },
   {
    "siec": "lidl",
@@ -113,7 +114,8 @@
    "produktId": "gouda-500",
    "gr": 1199,
    "zrodlo": "Gazetka Lidla, stałe ceny",
-   "data": "2026-12-25"
+   "data": "2026-12-25",
+   "co": "Pilos"
   },
   {
    "siec": "biedronka",
@@ -127,14 +129,16 @@
    "produktId": "gouda-300",
    "gr": 849,
    "zrodlo": "Gazetka Lidla, stałe ceny",
-   "data": "2026-12-25"
+   "data": "2026-12-25",
+   "co": "Pilos"
   },
   {
    "siec": "lidl",
    "produktId": "edam-150",
    "gr": 449,
    "zrodlo": "Gazetka Lidla, stałe ceny",
-   "data": "2026-12-25"
+   "data": "2026-12-25",
+   "co": "Pilos"
   },
   {
    "siec": "biedronka",
@@ -218,21 +222,24 @@
    "produktId": "spaghetti",
    "gr": 249,
    "zrodlo": "Gazetka Lidla, stałe ceny",
-   "data": "2026-12-25"
+   "data": "2026-12-25",
+   "co": "Combino"
   },
   {
    "siec": "lidl",
    "produktId": "penne",
    "gr": 299,
    "zrodlo": "Gazetka Lidla, stałe ceny",
-   "data": "2026-12-25"
+   "data": "2026-12-25",
+   "co": "Combino"
   },
   {
    "siec": "lidl",
    "produktId": "fusilli",
    "gr": 299,
    "zrodlo": "Gazetka Lidla, stałe ceny",
-   "data": "2026-12-25"
+   "data": "2026-12-25",
+   "co": "Combino"
   },
   {
    "siec": "lidl",
@@ -246,7 +253,8 @@
    "produktId": "lasagne-makaron",
    "gr": 499,
    "zrodlo": "Gazetka Lidla, stałe ceny",
-   "data": "2026-12-25"
+   "data": "2026-12-25",
+   "co": "Combino"
   },
   {
    "siec": "lidl",
@@ -295,7 +303,8 @@
    "produktId": "ketchup",
    "gr": 349,
    "zrodlo": "Gazetka Lidla, stałe ceny",
-   "data": "2026-12-25"
+   "data": "2026-12-25",
+   "co": "Kania"
   },
   {
    "siec": "lidl",
@@ -477,7 +486,8 @@
    "produktId": "platki-czekoladowe",
    "gr": 649,
    "zrodlo": "Gazetka Lidla, stałe ceny",
-   "data": "2026-12-25"
+   "data": "2026-12-25",
+   "co": "Crownfield"
   },
   {
    "siec": "lidl",
@@ -512,21 +522,24 @@
    "produktId": "sok-pomaranczowy",
    "gr": 399,
    "zrodlo": "Gazetka Lidla, stałe ceny",
-   "data": "2026-12-25"
+   "data": "2026-12-25",
+   "co": "Solevita"
   },
   {
    "siec": "lidl",
    "produktId": "sok-jablkowy",
    "gr": 249,
    "zrodlo": "Gazetka Lidla, stałe ceny",
-   "data": "2026-12-25"
+   "data": "2026-12-25",
+   "co": "Solevita"
   },
   {
    "siec": "lidl",
    "produktId": "ice-tea",
    "gr": 299,
    "zrodlo": "Gazetka Lidla, stałe ceny",
-   "data": "2026-12-25"
+   "data": "2026-12-25",
+   "co": "Freeway"
   },
   {
    "siec": "lidl",
@@ -1142,7 +1155,8 @@
    "produktId": "olej-1l",
    "gr": 679,
    "zrodlo": "Gazetka Biedronki od 22.12",
-   "data": "2026-12-22"
+   "data": "2026-12-22",
+   "co": "Kujawski"
   },
   {
    "siec": "biedronka",
@@ -1184,7 +1198,8 @@
    "produktId": "kawa-rozpuszczalna",
    "gr": 3699,
    "zrodlo": "Gazetka Biedronki od 22.12",
-   "data": "2026-12-22"
+   "data": "2026-12-22",
+   "co": "Nescafé"
   },
   {
    "siec": "kaufland",
@@ -1247,7 +1262,8 @@
    "produktId": "chleb",
    "gr": 399,
    "zrodlo": "Gazetka Biedronki od 22.12",
-   "data": "2026-12-22"
+   "data": "2026-12-22",
+   "co": "Chleb Rodzinny"
   },
   {
    "siec": "dino",
@@ -1513,7 +1529,8 @@
    "produktId": "salatka-gotowa",
    "gr": 939,
    "zrodlo": "Gazetka Biedronki od 22.12",
-   "data": "2026-12-22"
+   "data": "2026-12-22",
+   "co": "Lisner"
   },
   {
    "siec": "biedronka",

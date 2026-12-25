@@ -42,6 +42,12 @@ export function obiekty(html, poczatek) {
   return wynik;
 }
 
+/** Nazwa z gazetki do pokazania w apce: bez rozmiaru opakowania i krótka. */
+export const ladna = (n) => {
+  const x = n.replace(/\s+/g, ' ').replace(/[,\s]*\b\d+([.,]\d+)?\s?(kg|g|ml|l|szt\.?)$/i, '').trim();
+  const y = x.length <= 48 ? x : x.slice(0, 48).replace(/\s\S*$/, '');
+  return y.replace(/^\p{Lu}{4,}/u, (w) => w[0] + w.slice(1).toLowerCase());
+};
 export function kaufland(html, dzis) {
   const ceny = [], promocje = [];
   const oferty = new Map(obiekty(html, '{"offerId":"').map((o) => [o.offerId, o]));
@@ -50,9 +56,9 @@ export function kaufland(html, dzis) {
     const id = dopasuj(nazwa, (o.unit ?? '').trim());
     if (!id || !o.price || o.loyaltyDiscount || !/^\d{4}-\d\d-\d\d$/.test(o.dateTo ?? '') || o.dateTo < dzis) continue;
     const d = (x) => `${Number(x.slice(8))}.${x.slice(5, 7)}`;
-    promocje.push({ siec: 'kaufland', produktId: id, gr: Math.round(o.price * 100), warunek: '', zrodlo: `Kaufland, oferta ${d(o.dateFrom)} do ${d(o.dateTo)}`, od: o.dateFrom, do: o.dateTo });
+    promocje.push({ siec: 'kaufland', produktId: id, gr: Math.round(o.price * 100), warunek: '', co: ladna(nazwa), zrodlo: `Kaufland, oferta ${d(o.dateFrom)} do ${d(o.dateTo)}`, od: o.dateFrom, do: o.dateTo });
     const stara = gr(o.formattedOldPrice);
-    if (stara > o.price * 100) ceny.push({ siec: 'kaufland', produktId: id, gr: stara, zrodlo: 'Kaufland, strona sklepu', data: dzis });
+    if (stara > o.price * 100) ceny.push({ siec: 'kaufland', produktId: id, gr: stara, co: ladna(nazwa), zrodlo: 'Kaufland, strona sklepu', data: dzis });
   }
   return { ofert: oferty.size, ceny, promocje };
 }
@@ -72,7 +78,7 @@ export function dino(html, dzis) {
     for (const [n, o] of [[kand.at(-1), kand.at(-1)], [kand.at(-2), kand.at(-1)], [kand.at(-1), w[ko - 1]]]) {
       if (!n) continue;
       const id = dopasuj(n.replace(/\s(szt|kg)$/, (x) => x), o ?? '') ?? (/schłodzon/.test(n) ? dopasuj(n, '1 kg') : null);
-      if (id) { ceny.push({ siec: 'dino', produktId: id, gr: gr(c[1]), zrodlo: 'Dino, strona sklepu', data: dzis }); break; }
+      if (id) { ceny.push({ siec: 'dino', produktId: id, gr: gr(c[1]), co: ladna(n), zrodlo: 'Dino, strona sklepu', data: dzis }); break; }
     }
   }
   return { ofert, ceny, promocje: [] };
@@ -88,6 +94,12 @@ const LIDL = [
   // bez ceny jednostkowej: tylko potwierdzamy, że znana cena nadal jest na stronie z tym produktem
   ['maka-tortowa', /tortowa/i, 0], ['maka-luksusowa', /luksusowa/i, 0], ['skrobia', /skrobia/i, 0], ['sok-pomaranczowy', /solevita sok 100%/i, 0], ['sok-jablkowy', /solevita sok 100%/i, 0], ['tymbark', /tymbark/i, 0], ['swiderki', /świderki/i, 0], ['papier-toaletowy', /papier toaletowy rumiankowy/i, 0], ['recznik-papierowy', /ręcznik papierowy.*big size/i, 0], ['kapsulki-vizir', /vizir/i, 0], ['plyn-lenor', /lenor/i, 0], ['platki-czekoladowe', /crownfield/i, 0], ['napoj-owsiany', /owsiany/i, 0], ['napoj-migdalowy', /migdałowy/i, 0], ['napoj-sojowy', /sojowy/i, 0],
 ];
+// Marki tam, gdzie wzór nazwy i tak ich wymaga. Reszty nie zgadujemy.
+const MARKA = {
+  lidl: { 'gouda-500': 'Pilos', 'gouda-300': 'Pilos', 'edam-150': 'Pilos', ketchup: 'Kania', spaghetti: 'Combino', penne: 'Combino', fusilli: 'Combino', 'lasagne-makaron': 'Combino', 'ice-tea': 'Freeway', 'sok-pomaranczowy': 'Solevita', 'sok-jablkowy': 'Solevita', 'platki-czekoladowe': 'Crownfield' },
+  biedronka: { maslo: 'Mleczna Dolina', 'olej-1l': 'Kujawski', 'kawa-ziarnista': "Café d'Or", 'kawa-rozpuszczalna': 'Nescafé', 'salatka-gotowa': 'Lisner', 'papier-toaletowy': 'Queen', chleb: 'Chleb Rodzinny' },
+};
+export const zMarka = (c) => { const co = c.co ?? MARKA[c.siec]?.[c.produktId]; return co && /^Gazetka (Lidla|Biedronki)/.test(c.zrodlo) ? { ...c, co } : c; };
 export function lidl(gazetka, dzis, znane = new Map()) {
   const ceny = [];
   if (!(gazetka.offerStartDate <= dzis && dzis <= gazetka.offerEndDate)) return { ofert: 0, ceny, promocje: [] };
@@ -172,7 +184,7 @@ export function polacz(stare, nowe, dzis) {
   const ceny = new Map(stare.ceny.map((c) => [klucz(c), c]));
   const podejrzane = {};
   let zmian = 0;
-  for (const c of nowe.ceny) {
+  for (const c of nowe.ceny.map(zMarka)) {
     if (c.gr < 20 || c.gr > 20_000) continue;
     const byla = ceny.get(klucz(c));
     if (byla && c.data < byla.data) continue; // starsza gazetka nie nadpisuje nowszej ceny
