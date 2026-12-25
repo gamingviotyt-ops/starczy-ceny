@@ -1521,6 +1521,286 @@
    "gr": 1049,
    "zrodlo": "Gazetka Biedronki od 22.12",
    "data": "2026-12-22"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "borowki-400",
+   "gr": 2799,
+   "zrodlo": "Paragon z Lidla",
+   "data": "2026-11-24"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "pomelo",
+   "gr": 1199,
+   "zrodlo": "Paragon z Lidla",
+   "data": "2026-11-24"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "jajka-zielononozka",
+   "gr": 1399,
+   "zrodlo": "Paragon z Lidla",
+   "data": "2026-12-09"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "pomarancze",
+   "gr": 399,
+   "zrodlo": "Paragon z Lidla",
+   "data": "2026-12-09"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "kluski-na-parze",
+   "gr": 322,
+   "zrodlo": "Paragon z Lidla",
+   "data": "2026-11-24"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "mix-salat",
+   "gr": 468,
+   "zrodlo": "Paragon z Lidla",
+   "data": "2026-12-06"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "mleko-bez-laktozy",
+   "gr": 369,
+   "zrodlo": "Paragon z Lidla",
+   "data": "2026-12-23"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "ogorek-szt",
+   "gr": 299,
+   "zrodlo": "Paragon z Lidla",
+   "data": "2026-12-23"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "kapusta-pekinska",
+   "gr": 599,
+   "zrodlo": "Paragon z Lidla",
+   "data": "2026-11-24"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "chleb-tostowy",
+   "gr": 299,
+   "zrodlo": "Paragon z Lidla",
+   "data": "2026-12-06"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "hummus",
+   "gr": 469,
+   "zrodlo": "Paragon z Lidla",
+   "data": "2026-12-06"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "daktyle",
+   "gr": 799,
+   "zrodlo": "Paragon z Lidla",
+   "data": "2026-11-27"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "sos-do-pizzy",
+   "gr": 499,
+   "zrodlo": "Paragon z Lidla",
+   "data": "2026-11-27"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "reklamowka",
+   "gr": 79,
+   "zrodlo": "Paragon z Lidla",
+   "data": "2026-11-27"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "pietruszka",
+   "gr": 699,
+   "zrodlo": "Paragon z Lidla",
+   "data": "2026-12-06"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "gnocchi",
+   "gr": 469,
+   "zrodlo": "Paragon z Lidla",
+   "data": "2026-12-06"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "warzywa-patelnia",
+   "gr": 999,
+   "zrodlo": "Paragon z Lidla",
+   "data": "2026-12-06"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "passata",
+   "gr": 669,
+   "zrodlo": "Paragon z Lidla",
+   "data": "2026-12-23"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "kasza-manna",
+   "gr": 249,
+   "zrodlo": "Paragon z Lidla",
+   "data": "2026-12-06"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "ciecierzyca",
+   "gr": 649,
+   "zrodlo": "Paragon z Lidla",
+   "data": "2026-12-06"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "kalafior",
+   "gr": 999,
+   "zrodlo": "Paragon z Lidla",
+   "data": "2026-12-06"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "cebula",
+   "gr": 399,
+   "zrodlo": "Paragon z Lidla",
+   "data": "2026-12-06"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "makaron-udon",
+   "gr": 329,
+   "zrodlo": "Paragon z Lidla",
+   "data": "2026-12-09"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "pomidory-krojone",
+   "gr": 299,
+   "zrodlo": "Paragon z Lidla",
+   "data": "2026-12-09"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "syrop",
+   "gr": 999,
+   "zrodlo": "Paragon z Lidla",
+   "data": "2026-12-09"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "banany",
+   "gr": 699,
+   "zrodlo": "Paragon z Lidla",
+   "data": "2026-12-09"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "szczypiorek",
+   "gr": 299,
+   "zrodlo": "Paragon z Lidla",
+   "data": "2026-12-23"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "imbir",
+   "gr": 1690,
+   "zrodlo": "Paragon z Lidla",
+   "data": "2026-12-09"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "limetka",
+   "gr": 199,
+   "zrodlo": "Paragon z Lidla",
+   "data": "2026-12-09"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "ricotta",
+   "gr": 549,
+   "zrodlo": "Paragon z Lidla",
+   "data": "2026-12-23"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "mascarpone",
+   "gr": 699,
+   "zrodlo": "Paragon z Lidla",
+   "data": "2026-12-23"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "salata",
+   "gr": 399,
+   "zrodlo": "Paragon z Lidla",
+   "data": "2026-12-23"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "brokul",
+   "gr": 399,
+   "zrodlo": "Paragon z Lidla",
+   "data": "2026-12-23"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "sok-tloczony",
+   "gr": 479,
+   "zrodlo": "Paragon z Lidla",
+   "data": "2026-12-23"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "smietana-30",
+   "gr": 659,
+   "zrodlo": "Paragon z Lidla",
+   "data": "2026-12-23"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "natka",
+   "gr": 299,
+   "zrodlo": "Paragon z Lidla",
+   "data": "2026-12-23"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "papryka",
+   "gr": 1499,
+   "zrodlo": "Paragon z Lidla",
+   "data": "2026-12-23"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "pieczarki-500",
+   "gr": 799,
+   "zrodlo": "Paragon z Lidla",
+   "data": "2026-12-23"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "szpinak",
+   "gr": 599,
+   "zrodlo": "Paragon z Lidla",
+   "data": "2026-12-23"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "mozzarella-tarta",
+   "gr": 839,
+   "zrodlo": "Paragon z Lidla",
+   "data": "2026-12-23"
   }
  ],
  "promocje": [
