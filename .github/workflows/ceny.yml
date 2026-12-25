@@ -22,8 +22,11 @@ jobs:
       - if: steps.pora.outputs.tak
         uses: actions/checkout@v5
       - if: steps.pora.outputs.tak
+        uses: actions/setup-python@v6
+        with: { python-version: '3.13' }
+      - if: steps.pora.outputs.tak
         continue-on-error: true
-        run: pip install -q rapidocr-onnxruntime==1.4.4 && python3 biedronka.py
+        run: pip install -q rapidocr-onnxruntime==1.2.3 && python3 biedronka.py
       - if: steps.pora.outputs.tak
         run: node --max-http-header-size=131072 ceny.mjs
       - if: always() && steps.pora.outputs.tak
