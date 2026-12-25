@@ -104,9 +104,13 @@ def main():
     from rapidocr_onnxruntime import RapidOCR
     ocr = RapidOCR()
     for u, od in sorted(nowe.items(), key=lambda x: x[1])[-2:]:
-        s = pobierz('https://www.biedronka.pl' + u).decode('utf8', 'ignore')
-        ident = re.search(r'galleryLeaflet\.init\(["\']([\w-]+)', s).group(1)
-        j = json.loads(pobierz(f'https://leaflet-api.prod.biedronka.cloud/api/leaflets/{ident}?ctx=web'))
+        try:
+            s = pobierz('https://www.biedronka.pl' + u).decode('utf8', 'ignore')
+            m = re.search(r'galleryLeaflet\.init\(\s*["\']([\w-]+)', s)
+            if not m: print(f'  {u}: brak gazetki na stronie', re.findall(r'.{0,60}[lL]eaflet.{0,60}', s)[:3]); continue
+            j = json.loads(pobierz(f'https://leaflet-api.prod.biedronka.cloud/api/leaflets/{m.group(1)}?ctx=web'))
+        except Exception as e:
+            print(f'  {u}: nie udało się pobrać ({e})'); continue
         strony = []
         for o in obrazki(j)[:150]:
             try: i = Image.open(io.BytesIO(pobierz(o))).convert('RGB')
