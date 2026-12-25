@@ -1,0 +1,31 @@
+name: Ceny o północy
+on:
+  schedule:
+    # GitHub liczy w UTC. Dwa terminy, bo Polska zmienia czas. Krok niżej przepuszcza tylko właściwy.
+    - cron: '0 22 * * *'
+    - cron: '0 23 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: ceny
+jobs:
+  ceny:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - id: pora
+        env:
+          CRON: ${{ github.event.schedule }}
+        run: |
+          przes=$(TZ=Europe/Warsaw date +%z)
+          if [ -z "$CRON" ] || { [ "$przes" = "+0100" ] && [ "$CRON" = "0 23 * * *" ]; } || { [ "$przes" = "+0200" ] && [ "$CRON" = "0 22 * * *" ]; }; then echo "tak=1" >> "$GITHUB_OUTPUT"; fi
+      - if: steps.pora.outputs.tak
+        uses: actions/checkout@v4
+      - if: steps.pora.outputs.tak
+        run: node ceny.mjs
+      - if: always() && steps.pora.outputs.tak
+        run: |
+          git config user.name "Starczy ceny"
+          git config user.email "actions@users.noreply.github.com"
+          git add ceny.json
+          git diff --cached --quiet || { git commit -m "Ceny $(TZ=Europe/Warsaw date +%F)"; git push; }

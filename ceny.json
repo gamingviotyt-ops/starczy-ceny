@@ -1,0 +1,2010 @@
+{
+ "wersja": 1,
+ "sprawdzone": "2026-12-25",
+ "ceny": [
+  {
+   "siec": "lidl",
+   "produktId": "mleko",
+   "gr": 319,
+   "zrodlo": "Porównanie cen KCI Kutno",
+   "data": "2026-12-23"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "mleko",
+   "gr": 329,
+   "zrodlo": "Porównanie cen KCI Kutno",
+   "data": "2026-12-23"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "napoj-owsiany",
+   "gr": 399,
+   "zrodlo": "Gazetka Lidl „Rewolucja cenowa”",
+   "data": "2026-12-13"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "napoj-migdalowy",
+   "gr": 499,
+   "zrodlo": "Gazetka Lidl „Rewolucja cenowa”",
+   "data": "2026-12-13"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "napoj-sojowy",
+   "gr": 399,
+   "zrodlo": "Gazetka Lidl „Rewolucja cenowa”",
+   "data": "2026-12-13"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "maslo",
+   "gr": 499,
+   "zrodlo": "Porównanie cen KCI Kutno",
+   "data": "2026-12-23"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "maslo",
+   "gr": 499,
+   "zrodlo": "Gazetka Biedronka, cena poza promocją",
+   "data": "2026-12-22"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "smietana",
+   "gr": 385,
+   "zrodlo": "Porównanie cen KCI Kutno",
+   "data": "2026-12-23"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "smietana",
+   "gr": 385,
+   "zrodlo": "Porównanie cen KCI Kutno",
+   "data": "2026-12-23"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "jajka",
+   "gr": 1087,
+   "zrodlo": "Porównanie cen KCI Kutno",
+   "data": "2026-12-23"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "jajka",
+   "gr": 899,
+   "zrodlo": "Porównanie cen KCI Kutno",
+   "data": "2026-12-23"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "twarog",
+   "gr": 449,
+   "zrodlo": "Średnia z gazetek 2026, wskazuje.pl",
+   "data": "2026-06-24"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "twarog",
+   "gr": 399,
+   "zrodlo": "Średnia z gazetek 2026, wskazuje.pl",
+   "data": "2026-06-24"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "twarog-sernikowy",
+   "gr": 979,
+   "zrodlo": "Porównanie cen KCI Kutno",
+   "data": "2026-12-23"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "twarog-sernikowy",
+   "gr": 799,
+   "zrodlo": "Porównanie cen KCI Kutno",
+   "data": "2026-12-23"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "mascarpone",
+   "gr": 699,
+   "zrodlo": "Gazetka Biedronka, cena poza promocją",
+   "data": "2026-12-22"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "gouda-500",
+   "gr": 1199,
+   "zrodlo": "Gazetka Lidl „Rewolucja cenowa”",
+   "data": "2026-12-13"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "gouda-500",
+   "gr": 1199,
+   "zrodlo": "Gazetka Biedronka, cena poza promocją",
+   "data": "2026-12-22"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "gouda-300",
+   "gr": 849,
+   "zrodlo": "Gazetka Lidl „Rewolucja cenowa”",
+   "data": "2026-12-13"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "edam-150",
+   "gr": 449,
+   "zrodlo": "Gazetka Lidl „Rewolucja cenowa”",
+   "data": "2026-12-13"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "ser-morski",
+   "gr": 1599,
+   "zrodlo": "Gazetka Biedronka, cena poza promocją",
+   "data": "2026-12-22"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "jogurt-bialkowy",
+   "gr": 299,
+   "zrodlo": "Gazetka Lidl „Rewolucja cenowa”",
+   "data": "2026-12-13"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "pudding-bialkowy",
+   "gr": 339,
+   "zrodlo": "Gazetka Lidl „Rewolucja cenowa”",
+   "data": "2026-12-13"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "napoj-bialkowy",
+   "gr": 399,
+   "zrodlo": "Gazetka Lidl „Rewolucja cenowa”",
+   "data": "2026-12-13"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "chleb",
+   "gr": 399,
+   "zrodlo": "Średnia z gazetek 2026, wskazuje.pl",
+   "data": "2026-06-24"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "chleb",
+   "gr": 449,
+   "zrodlo": "Średnia z gazetek 2026, wskazuje.pl",
+   "data": "2026-06-24"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "croissant",
+   "gr": 159,
+   "zrodlo": "Gazetka Lidl „Rewolucja cenowa”",
+   "data": "2026-12-13"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "pain-au-chocolat",
+   "gr": 239,
+   "zrodlo": "Gazetka Lidl „Rewolucja cenowa”",
+   "data": "2026-12-13"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "hot-dog",
+   "gr": 279,
+   "zrodlo": "Gazetka Lidl „Rewolucja cenowa”",
+   "data": "2026-12-13"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "maka-tortowa",
+   "gr": 169,
+   "zrodlo": "Gazetka Lidl „Rewolucja cenowa”",
+   "data": "2026-12-13"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "maka-luksusowa",
+   "gr": 179,
+   "zrodlo": "Gazetka Lidl „Rewolucja cenowa”",
+   "data": "2026-12-13"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "skrobia",
+   "gr": 549,
+   "zrodlo": "Gazetka Lidl „Rewolucja cenowa”",
+   "data": "2026-12-13"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "cukier",
+   "gr": 199,
+   "zrodlo": "Gazetka Lidl „Twoje niskie ceny”",
+   "data": "2026-11-28"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "spaghetti",
+   "gr": 249,
+   "zrodlo": "Gazetka Lidl „Rewolucja cenowa”",
+   "data": "2026-12-13"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "penne",
+   "gr": 299,
+   "zrodlo": "Gazetka Lidl „Rewolucja cenowa”",
+   "data": "2026-12-13"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "fusilli",
+   "gr": 299,
+   "zrodlo": "Gazetka Lidl „Rewolucja cenowa”",
+   "data": "2026-12-13"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "swiderki",
+   "gr": 379,
+   "zrodlo": "Gazetka Lidl „Rewolucja cenowa”",
+   "data": "2026-12-13"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "lasagne-makaron",
+   "gr": 499,
+   "zrodlo": "Gazetka Lidl „Rewolucja cenowa”",
+   "data": "2026-12-13"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "ryz",
+   "gr": 299,
+   "zrodlo": "Gazetka Lidl „Rewolucja cenowa”",
+   "data": "2026-12-13"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "olej",
+   "gr": 1349,
+   "zrodlo": "Gazetka Lidl „Twoje niskie ceny”",
+   "data": "2026-11-28"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "oliwa",
+   "gr": 2499,
+   "zrodlo": "Gazetka Lidl „Rewolucja cenowa”",
+   "data": "2026-12-13"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "margaryna-kasia",
+   "gr": 349,
+   "zrodlo": "Gazetka Lidl „Rewolucja cenowa”",
+   "data": "2026-12-13"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "margaryna-delma",
+   "gr": 479,
+   "zrodlo": "Gazetka Lidl „Rewolucja cenowa”",
+   "data": "2026-12-13"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "margaryna-rama",
+   "gr": 749,
+   "zrodlo": "Gazetka Lidl „Rewolucja cenowa”",
+   "data": "2026-12-13"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "ketchup",
+   "gr": 349,
+   "zrodlo": "Gazetka Lidl „Rewolucja cenowa”",
+   "data": "2026-12-13"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "ketchup-pudliszki",
+   "gr": 599,
+   "zrodlo": "Gazetka Lidl „Rewolucja cenowa”",
+   "data": "2026-12-13"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "ketchup-kotlin",
+   "gr": 499,
+   "zrodlo": "Gazetka Lidl „Rewolucja cenowa”",
+   "data": "2026-12-13"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "majonez",
+   "gr": 499,
+   "zrodlo": "Gazetka Lidl „Rewolucja cenowa”",
+   "data": "2026-12-13"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "majonez",
+   "gr": 889,
+   "zrodlo": "Porównanie cen KCI Kutno",
+   "data": "2026-12-23"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "majonez-winiary",
+   "gr": 799,
+   "zrodlo": "Gazetka Lidl „Rewolucja cenowa”",
+   "data": "2026-12-13"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "ogorki-konserwowe",
+   "gr": 699,
+   "zrodlo": "Porównanie cen KCI Kutno",
+   "data": "2026-12-23"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "ogorki-konserwowe",
+   "gr": 699,
+   "zrodlo": "Porównanie cen KCI Kutno",
+   "data": "2026-12-23"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "sledz",
+   "gr": 799,
+   "zrodlo": "Porównanie cen KCI Kutno",
+   "data": "2026-12-23"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "sledz",
+   "gr": 799,
+   "zrodlo": "Porównanie cen KCI Kutno",
+   "data": "2026-12-23"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "pomidory",
+   "gr": 749,
+   "zrodlo": "Średnia z gazetek 2026, wskazuje.pl",
+   "data": "2026-06-24"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "pomidory",
+   "gr": 679,
+   "zrodlo": "Średnia z gazetek 2026, wskazuje.pl",
+   "data": "2026-06-24"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "ogorek",
+   "gr": 599,
+   "zrodlo": "Średnia z gazetek 2026, wskazuje.pl",
+   "data": "2026-06-24"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "ogorek",
+   "gr": 529,
+   "zrodlo": "Średnia z gazetek 2026, wskazuje.pl",
+   "data": "2026-06-24"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "cebula",
+   "gr": 249,
+   "zrodlo": "Średnia z gazetek 2026, wskazuje.pl",
+   "data": "2026-06-24"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "cebula",
+   "gr": 199,
+   "zrodlo": "Średnia z gazetek 2026, wskazuje.pl",
+   "data": "2026-06-24"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "marchew",
+   "gr": 399,
+   "zrodlo": "Porównanie cen KCI Kutno",
+   "data": "2026-12-23"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "marchew",
+   "gr": 599,
+   "zrodlo": "Porównanie cen KCI Kutno",
+   "data": "2026-12-23"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "mandarynki",
+   "gr": 499,
+   "zrodlo": "Porównanie cen KCI Kutno",
+   "data": "2026-12-23"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "mandarynki",
+   "gr": 899,
+   "zrodlo": "Porównanie cen KCI Kutno",
+   "data": "2026-12-23"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "pomarancze",
+   "gr": 699,
+   "zrodlo": "Gazetka Biedronka, cena poza promocją",
+   "data": "2026-12-22"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "schab",
+   "gr": 1595,
+   "zrodlo": "Gazetka Biedronka, cena poza promocją",
+   "data": "2026-12-22"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "szynka-wieprzowa",
+   "gr": 1549,
+   "zrodlo": "Gazetka Biedronka, cena poza promocją",
+   "data": "2026-12-22"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "kielbasa-zywiecka",
+   "gr": 1889,
+   "zrodlo": "Gazetka Biedronka, cena poza promocją",
+   "data": "2026-12-22"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "losos",
+   "gr": 799,
+   "zrodlo": "Gazetka Biedronka, cena poza promocją",
+   "data": "2026-12-22"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "paluszki-dorsz",
+   "gr": 1999,
+   "zrodlo": "Gazetka Biedronka, cena poza promocją",
+   "data": "2026-12-22"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "pizza",
+   "gr": 999,
+   "zrodlo": "Gazetka Lidl „Rewolucja cenowa”",
+   "data": "2026-12-13"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "pierogi",
+   "gr": 599,
+   "zrodlo": "Gazetka Lidl „Rewolucja cenowa”",
+   "data": "2026-12-13"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "lasagne",
+   "gr": 1499,
+   "zrodlo": "Gazetka Lidl „Rewolucja cenowa”",
+   "data": "2026-12-13"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "zapiekanka",
+   "gr": 449,
+   "zrodlo": "Gazetka Lidl „Rewolucja cenowa”",
+   "data": "2026-12-13"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "platki-kukurydziane",
+   "gr": 449,
+   "zrodlo": "Gazetka Lidl „Rewolucja cenowa”",
+   "data": "2026-12-13"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "platki-czekoladowe",
+   "gr": 649,
+   "zrodlo": "Gazetka Lidl „Rewolucja cenowa”",
+   "data": "2026-12-13"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "platki-nestle",
+   "gr": 1599,
+   "zrodlo": "Gazetka Lidl „Rewolucja cenowa”",
+   "data": "2026-12-13"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "delicje",
+   "gr": 499,
+   "zrodlo": "Gazetka Lidl „Rewolucja cenowa”",
+   "data": "2026-12-13"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "pieguski",
+   "gr": 599,
+   "zrodlo": "Gazetka Lidl „Rewolucja cenowa”",
+   "data": "2026-12-13"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "markizy",
+   "gr": 499,
+   "zrodlo": "Gazetka Lidl „Rewolucja cenowa”",
+   "data": "2026-12-13"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "sok-pomaranczowy",
+   "gr": 399,
+   "zrodlo": "Gazetka Lidl „Rewolucja cenowa”",
+   "data": "2026-12-13"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "sok-jablkowy",
+   "gr": 249,
+   "zrodlo": "Gazetka Lidl „Rewolucja cenowa”",
+   "data": "2026-12-13"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "ice-tea",
+   "gr": 299,
+   "zrodlo": "Gazetka Lidl „Rewolucja cenowa”",
+   "data": "2026-12-13"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "lipton",
+   "gr": 549,
+   "zrodlo": "Gazetka Lidl „Rewolucja cenowa”",
+   "data": "2026-12-13"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "tymbark",
+   "gr": 349,
+   "zrodlo": "Gazetka Lidl „Rewolucja cenowa”",
+   "data": "2026-12-13"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "oshee",
+   "gr": 379,
+   "zrodlo": "Gazetka Lidl „Rewolucja cenowa”",
+   "data": "2026-12-13"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "kawa-mielona",
+   "gr": 2999,
+   "zrodlo": "Gazetka Biedronka, cena poza promocją",
+   "data": "2026-12-22"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "kawa-ziarnista",
+   "gr": 7999,
+   "zrodlo": "Gazetka Biedronka, cena poza promocją",
+   "data": "2026-12-22"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "papier-toaletowy",
+   "gr": 799,
+   "zrodlo": "Gazetka Lidl „Rewolucja cenowa”",
+   "data": "2026-12-13"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "recznik-papierowy",
+   "gr": 999,
+   "zrodlo": "Gazetka Lidl „Rewolucja cenowa”",
+   "data": "2026-12-13"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "kapsulki-vizir",
+   "gr": 3999,
+   "zrodlo": "Gazetka Lidl „Rewolucja cenowa”",
+   "data": "2026-12-13"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "plyn-lenor",
+   "gr": 1649,
+   "zrodlo": "Gazetka Lidl „Rewolucja cenowa”",
+   "data": "2026-12-13"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "olej-1l",
+   "gr": 599,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "ryz-1kg",
+   "gr": 399,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "sol",
+   "gr": 256,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "pieprz",
+   "gr": 129,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "bulka-tarta",
+   "gr": 429,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "chleb-tostowy",
+   "gr": 398,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "drozdze",
+   "gr": 99,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "kasza-jeczmienna",
+   "gr": 259,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "kasza-gryczana",
+   "gr": 578,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "platki-owsiane",
+   "gr": 289,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "jogurt-grecki",
+   "gr": 298,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "jogurt-owocowy",
+   "gr": 209,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "serek-wiejski",
+   "gr": 298,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "maslanka",
+   "gr": 219,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "mozzarella",
+   "gr": 345,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "gouda-150",
+   "gr": 448,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "musztarda",
+   "gr": 199,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "passata",
+   "gr": 655,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "kukurydza",
+   "gr": 329,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "groszek",
+   "gr": 265,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "tunczyk",
+   "gr": 488,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "kapusta-kiszona",
+   "gr": 339,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "frytki",
+   "gr": 694,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "paluszki",
+   "gr": 399,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "czekolada",
+   "gr": 499,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "kawa-rozpuszczalna",
+   "gr": 3698,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "kawa-rozpuszczalna",
+   "gr": 3699,
+   "zrodlo": "Kaufland, strona sklepu",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "dino",
+   "produktId": "kawa-rozpuszczalna",
+   "gr": 2399,
+   "zrodlo": "Dino, strona sklepu",
+   "data": "2026-12-23"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "mielone",
+   "gr": 1419,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "mielone-wolowe",
+   "gr": 2299,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "udka",
+   "gr": 1498,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "udka",
+   "gr": 1199,
+   "zrodlo": "Kaufland, strona sklepu",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "skrzydelka",
+   "gr": 798,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "skrzydelka",
+   "gr": 899,
+   "zrodlo": "Kaufland, strona sklepu",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "slaska",
+   "gr": 1363,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "kabanosy",
+   "gr": 1199,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "cytryny",
+   "gr": 498,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "cytryny",
+   "gr": 599,
+   "zrodlo": "Kaufland, strona sklepu",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "kiwi",
+   "gr": 198,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "gruszki",
+   "gr": 598,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "winogrona",
+   "gr": 1199,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "awokado",
+   "gr": 599,
+   "zrodlo": "Kaufland, strona sklepu",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "mango",
+   "gr": 599,
+   "zrodlo": "Kaufland, strona sklepu",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "grejpfrut",
+   "gr": 699,
+   "zrodlo": "Kaufland, strona sklepu",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "buraki",
+   "gr": 249,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "dino",
+   "produktId": "buraki",
+   "gr": 249,
+   "zrodlo": "Dino, strona sklepu",
+   "data": "2026-12-23"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "brokul",
+   "gr": 598,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "czosnek",
+   "gr": 198,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "salata",
+   "gr": 598,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "pieczarki",
+   "gr": 499,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "cukinia",
+   "gr": 898,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "por",
+   "gr": 579,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "dino",
+   "produktId": "por",
+   "gr": 499,
+   "zrodlo": "Dino, strona sklepu",
+   "data": "2026-12-23"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "kapusta-pekinska",
+   "gr": 498,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "dino",
+   "produktId": "kapusta-wloska",
+   "gr": 499,
+   "zrodlo": "Dino, strona sklepu",
+   "data": "2026-12-23"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "kapusta-biala",
+   "gr": 229,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "plyn-do-naczyn",
+   "gr": 526,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "tabletki-zmywarka",
+   "gr": 729,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "zel-pod-prysznic",
+   "gr": 799,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "mydlo-w-plynie",
+   "gr": 898,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "pasta-do-zebow",
+   "gr": 1269,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "worki",
+   "gr": 349,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "proszek",
+   "gr": 1899,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "mleko",
+   "gr": 248,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "maslo",
+   "gr": 498,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "smietana",
+   "gr": 488,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "jajka",
+   "gr": 998,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "twarog",
+   "gr": 365,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "jogurt-naturalny",
+   "gr": 249,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "gouda-500",
+   "gr": 1198,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "edam-150",
+   "gr": 448,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "chleb",
+   "gr": 439,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "bulka",
+   "gr": 34,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "maka-luksusowa",
+   "gr": 209,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "cukier",
+   "gr": 198,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "spaghetti",
+   "gr": 448,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "olej",
+   "gr": 1797,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "cola",
+   "gr": 898,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "woda",
+   "gr": 98,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "herbata",
+   "gr": 579,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "papier-toaletowy",
+   "gr": 648,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "sok-pomaranczowy",
+   "gr": 478,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "ketchup-kotlin",
+   "gr": 579,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "pomidory",
+   "gr": 1798,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "papryka",
+   "gr": 1948,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "filet-kurczak",
+   "gr": 2798,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "pomarancze",
+   "gr": 899,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "mandarynki",
+   "gr": 898,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "jablka",
+   "gr": 399,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "banany",
+   "gr": 598,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "marchew",
+   "gr": 289,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "ziemniaki",
+   "gr": 325,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "cebula",
+   "gr": 298,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "schab",
+   "gr": 1594,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "szynka-wieprzowa",
+   "gr": 1698,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "dino",
+   "produktId": "maslo",
+   "gr": 499,
+   "zrodlo": "Dino, strona sklepu",
+   "data": "2026-12-23"
+  },
+  {
+   "siec": "dino",
+   "produktId": "szynka-wieprzowa",
+   "gr": 1799,
+   "zrodlo": "Dino, strona sklepu",
+   "data": "2026-12-23"
+  },
+  {
+   "siec": "dino",
+   "produktId": "pomarancze",
+   "gr": 599,
+   "zrodlo": "Dino, strona sklepu",
+   "data": "2026-12-23"
+  },
+  {
+   "siec": "dino",
+   "produktId": "twarog-sernikowy",
+   "gr": 979,
+   "zrodlo": "Dino, strona sklepu",
+   "data": "2026-12-23"
+  },
+  {
+   "siec": "dino",
+   "produktId": "woda",
+   "gr": 199,
+   "zrodlo": "Dino, strona sklepu",
+   "data": "2026-12-23"
+  },
+  {
+   "siec": "dino",
+   "produktId": "tymbark",
+   "gr": 349,
+   "zrodlo": "Dino, strona sklepu",
+   "data": "2026-12-23"
+  },
+  {
+   "siec": "dino",
+   "produktId": "filet-kurczak",
+   "gr": 1699,
+   "zrodlo": "Porównanie cen o2.pl, grudzień 2026",
+   "data": "2026-12-03"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "filet-kurczak",
+   "gr": 2480,
+   "zrodlo": "Porównanie cen o2.pl, grudzień 2026",
+   "data": "2026-12-03"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "filet-kurczak",
+   "gr": 2499,
+   "zrodlo": "Porównanie cen o2.pl, grudzień 2026",
+   "data": "2026-12-03"
+  },
+  {
+   "siec": "dino",
+   "produktId": "schab",
+   "gr": 2099,
+   "zrodlo": "Porównanie cen o2.pl, grudzień 2026",
+   "data": "2026-12-03"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "schab",
+   "gr": 1595,
+   "zrodlo": "Porównanie cen o2.pl, grudzień 2026",
+   "data": "2026-12-03"
+  },
+  {
+   "siec": "dino",
+   "produktId": "jablka",
+   "gr": 399,
+   "zrodlo": "Porównanie cen o2.pl, grudzień 2026",
+   "data": "2026-12-03"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "jablka",
+   "gr": 449,
+   "zrodlo": "Porównanie cen o2.pl, grudzień 2026",
+   "data": "2026-12-03"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "jablka",
+   "gr": 499,
+   "zrodlo": "Porównanie cen o2.pl, grudzień 2026",
+   "data": "2026-12-03"
+  },
+  {
+   "siec": "dino",
+   "produktId": "cukier",
+   "gr": 199,
+   "zrodlo": "Porównanie cen o2.pl, grudzień 2026",
+   "data": "2026-12-03"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "cukier",
+   "gr": 199,
+   "zrodlo": "Porównanie cen o2.pl, grudzień 2026",
+   "data": "2026-12-03"
+  },
+  {
+   "siec": "dino",
+   "produktId": "mandarynki",
+   "gr": 399,
+   "zrodlo": "Porównanie cen o2.pl, grudzień 2026",
+   "data": "2026-12-03"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "jajka",
+   "gr": 1149,
+   "zrodlo": "Kaufland, strona sklepu",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "filet-kurczak",
+   "gr": 2470,
+   "zrodlo": "Kaufland, strona sklepu",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "margaryna-rama",
+   "gr": 999,
+   "zrodlo": "Kaufland, strona sklepu",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "pieguski",
+   "gr": 699,
+   "zrodlo": "Kaufland, strona sklepu",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "markizy",
+   "gr": 559,
+   "zrodlo": "Kaufland, strona sklepu",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "papier-toaletowy",
+   "gr": 1379,
+   "zrodlo": "Kaufland, strona sklepu",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "woda",
+   "gr": 179,
+   "zrodlo": "Kaufland, strona sklepu",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "szynka-plastry",
+   "gr": 999,
+   "zrodlo": "Kaufland, strona sklepu",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "camembert",
+   "gr": 699,
+   "zrodlo": "Kaufland, strona sklepu",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "feta",
+   "gr": 1739,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "auchan",
+   "produktId": "fasola",
+   "gr": 599,
+   "zrodlo": "Auchan, sklep internetowy",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "poledwiczka",
+   "gr": 3299,
+   "zrodlo": "Kaufland, strona sklepu",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "dino",
+   "produktId": "pasztet",
+   "gr": 259,
+   "zrodlo": "Dino, strona sklepu",
+   "data": "2026-12-23"
+  },
+  {
+   "siec": "dino",
+   "produktId": "metka",
+   "gr": 699,
+   "zrodlo": "Dino, strona sklepu",
+   "data": "2026-12-23"
+  },
+  {
+   "siec": "dino",
+   "produktId": "pierogi-500",
+   "gr": 719,
+   "zrodlo": "Dino, strona sklepu",
+   "data": "2026-12-23"
+  },
+  {
+   "siec": "dino",
+   "produktId": "lody",
+   "gr": 1149,
+   "zrodlo": "Dino, strona sklepu",
+   "data": "2026-12-23"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "ciasto-francuskie",
+   "gr": 659,
+   "zrodlo": "Kaufland, strona sklepu",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "tortilla",
+   "gr": 419,
+   "zrodlo": "Kaufland, strona sklepu",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "oreo",
+   "gr": 599,
+   "zrodlo": "Kaufland, strona sklepu",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "ciastka",
+   "gr": 599,
+   "zrodlo": "Kaufland, strona sklepu",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "baton",
+   "gr": 359,
+   "zrodlo": "Kaufland, strona sklepu",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "dino",
+   "produktId": "baton",
+   "gr": 399,
+   "zrodlo": "Dino, strona sklepu",
+   "data": "2026-12-23"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "chipsy",
+   "gr": 899,
+   "zrodlo": "Kaufland, strona sklepu",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "prazynki",
+   "gr": 659,
+   "zrodlo": "Kaufland, strona sklepu",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "dino",
+   "produktId": "prazynki",
+   "gr": 599,
+   "zrodlo": "Dino, strona sklepu",
+   "data": "2026-12-23"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "pepsi",
+   "gr": 1019,
+   "zrodlo": "Kaufland, strona sklepu",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "dino",
+   "produktId": "woda-gazowana",
+   "gr": 199,
+   "zrodlo": "Dino, strona sklepu",
+   "data": "2026-12-23"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "inka",
+   "gr": 649,
+   "zrodlo": "Kaufland, strona sklepu",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "szampon",
+   "gr": 1699,
+   "zrodlo": "Kaufland, strona sklepu",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "mydlo-kostka",
+   "gr": 199,
+   "zrodlo": "Kaufland, strona sklepu",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "kapsulki-zmywarka",
+   "gr": 6749,
+   "zrodlo": "Kaufland, strona sklepu",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "karma-kot",
+   "gr": 2499,
+   "zrodlo": "Kaufland, strona sklepu",
+   "data": "2026-12-25"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "karma-pies",
+   "gr": 2299,
+   "zrodlo": "Kaufland, strona sklepu",
+   "data": "2026-12-25"
+  }
+ ],
+ "promocje": [
+  {
+   "siec": "kaufland",
+   "produktId": "jajka",
+   "gr": 849,
+   "warunek": "",
+   "zrodlo": "Kaufland, oferta 28.12 do 31.12",
+   "od": "2026-12-28",
+   "do": "2026-12-31"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "filet-kurczak",
+   "gr": 1499,
+   "warunek": "",
+   "zrodlo": "Kaufland, oferta 28.12 do 31.12",
+   "od": "2026-12-28",
+   "do": "2026-12-31"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "margaryna-rama",
+   "gr": 699,
+   "warunek": "",
+   "zrodlo": "Kaufland, oferta 28.12 do 31.12",
+   "od": "2026-12-28",
+   "do": "2026-12-31"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "pieguski",
+   "gr": 449,
+   "warunek": "",
+   "zrodlo": "Kaufland, oferta 28.12 do 31.12",
+   "od": "2026-12-28",
+   "do": "2026-12-31"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "markizy",
+   "gr": 399,
+   "warunek": "",
+   "zrodlo": "Kaufland, oferta 28.12 do 31.12",
+   "od": "2026-12-28",
+   "do": "2026-12-31"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "papier-toaletowy",
+   "gr": 899,
+   "warunek": "",
+   "zrodlo": "Kaufland, oferta 28.12 do 31.12",
+   "od": "2026-12-28",
+   "do": "2026-12-31"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "woda",
+   "gr": 169,
+   "warunek": "",
+   "zrodlo": "Kaufland, oferta 28.12 do 31.12",
+   "od": "2026-12-28",
+   "do": "2026-12-31"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "mandarynki",
+   "gr": 599,
+   "warunek": "",
+   "zrodlo": "Kaufland, oferta 28.12 do 31.12",
+   "od": "2026-12-28",
+   "do": "2026-12-31"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "majonez-winiary",
+   "gr": 599,
+   "warunek": "",
+   "zrodlo": "Kaufland, oferta 28.12 do 31.12",
+   "od": "2026-12-28",
+   "do": "2026-12-31"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "ketchup-kotlin",
+   "gr": 499,
+   "warunek": "",
+   "zrodlo": "Kaufland, oferta 28.12 do 31.12",
+   "od": "2026-12-28",
+   "do": "2026-12-31"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "sok-jablkowy",
+   "gr": 399,
+   "warunek": "",
+   "zrodlo": "Kaufland, oferta 28.12 do 31.12",
+   "od": "2026-12-28",
+   "do": "2026-12-31"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "sok-pomaranczowy",
+   "gr": 499,
+   "warunek": "",
+   "zrodlo": "Kaufland, oferta 28.12 do 31.12",
+   "od": "2026-12-28",
+   "do": "2026-12-31"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "kawa-rozpuszczalna",
+   "gr": 2399,
+   "warunek": "",
+   "zrodlo": "Kaufland, oferta 28.12 do 31.12",
+   "od": "2026-12-28",
+   "do": "2026-12-31"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "udka",
+   "gr": 649,
+   "warunek": "",
+   "zrodlo": "Kaufland, oferta 28.12 do 31.12",
+   "od": "2026-12-28",
+   "do": "2026-12-31"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "skrzydelka",
+   "gr": 699,
+   "warunek": "",
+   "zrodlo": "Kaufland, oferta 28.12 do 31.12",
+   "od": "2026-12-28",
+   "do": "2026-12-31"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "cytryny",
+   "gr": 399,
+   "warunek": "",
+   "zrodlo": "Kaufland, oferta 28.12 do 31.12",
+   "od": "2026-12-28",
+   "do": "2026-12-31"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "awokado",
+   "gr": 399,
+   "warunek": "",
+   "zrodlo": "Kaufland, oferta 28.12 do 31.12",
+   "od": "2026-12-28",
+   "do": "2026-12-31"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "mango",
+   "gr": 499,
+   "warunek": "",
+   "zrodlo": "Kaufland, oferta 28.12 do 31.12",
+   "od": "2026-12-28",
+   "do": "2026-12-31"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "grejpfrut",
+   "gr": 499,
+   "warunek": "",
+   "zrodlo": "Kaufland, oferta 28.12 do 31.12",
+   "od": "2026-12-28",
+   "do": "2026-12-31"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "szynka-plastry",
+   "gr": 799,
+   "warunek": "",
+   "zrodlo": "Kaufland, oferta 28.12 do 31.12",
+   "od": "2026-12-28",
+   "do": "2026-12-31"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "camembert",
+   "gr": 499,
+   "warunek": "",
+   "zrodlo": "Kaufland, oferta 28.12 do 31.12",
+   "od": "2026-12-28",
+   "do": "2026-12-31"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "poledwiczka",
+   "gr": 2699,
+   "warunek": "",
+   "zrodlo": "Kaufland, oferta 28.12 do 31.12",
+   "od": "2026-12-28",
+   "do": "2026-12-31"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "ciasto-francuskie",
+   "gr": 389,
+   "warunek": "",
+   "zrodlo": "Kaufland, oferta 28.12 do 31.12",
+   "od": "2026-12-28",
+   "do": "2026-12-31"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "tortilla",
+   "gr": 349,
+   "warunek": "",
+   "zrodlo": "Kaufland, oferta 28.12 do 31.12",
+   "od": "2026-12-28",
+   "do": "2026-12-31"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "miod",
+   "gr": 1999,
+   "warunek": "",
+   "zrodlo": "Kaufland, oferta 28.12 do 31.12",
+   "od": "2026-12-28",
+   "do": "2026-12-31"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "oreo",
+   "gr": 399,
+   "warunek": "",
+   "zrodlo": "Kaufland, oferta 28.12 do 31.12",
+   "od": "2026-12-28",
+   "do": "2026-12-31"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "ciastka",
+   "gr": 349,
+   "warunek": "",
+   "zrodlo": "Kaufland, oferta 28.12 do 31.12",
+   "od": "2026-12-28",
+   "do": "2026-12-31"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "baton",
+   "gr": 249,
+   "warunek": "",
+   "zrodlo": "Kaufland, oferta 28.12 do 31.12",
+   "od": "2026-12-28",
+   "do": "2026-12-31"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "chipsy",
+   "gr": 599,
+   "warunek": "",
+   "zrodlo": "Kaufland, oferta 28.12 do 31.12",
+   "od": "2026-12-28",
+   "do": "2026-12-31"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "prazynki",
+   "gr": 499,
+   "warunek": "",
+   "zrodlo": "Kaufland, oferta 28.12 do 31.12",
+   "od": "2026-12-28",
+   "do": "2026-12-31"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "pepsi",
+   "gr": 599,
+   "warunek": "",
+   "zrodlo": "Kaufland, oferta 28.12 do 31.12",
+   "od": "2026-12-28",
+   "do": "2026-12-31"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "inka",
+   "gr": 499,
+   "warunek": "",
+   "zrodlo": "Kaufland, oferta 28.12 do 31.12",
+   "od": "2026-12-28",
+   "do": "2026-12-31"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "szampon",
+   "gr": 1499,
+   "warunek": "",
+   "zrodlo": "Kaufland, oferta 28.12 do 31.12",
+   "od": "2026-12-28",
+   "do": "2026-12-31"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "mydlo-kostka",
+   "gr": 149,
+   "warunek": "",
+   "zrodlo": "Kaufland, oferta 28.12 do 31.12",
+   "od": "2026-12-28",
+   "do": "2026-12-31"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "pasta-blendamed",
+   "gr": 599,
+   "warunek": "",
+   "zrodlo": "Kaufland, oferta 28.12 do 31.12",
+   "od": "2026-12-28",
+   "do": "2026-12-31"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "kapsulki-zmywarka",
+   "gr": 4999,
+   "warunek": "",
+   "zrodlo": "Kaufland, oferta 28.12 do 31.12",
+   "od": "2026-12-28",
+   "do": "2026-12-31"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "karma-kot",
+   "gr": 1499,
+   "warunek": "",
+   "zrodlo": "Kaufland, oferta 28.12 do 31.12",
+   "od": "2026-12-28",
+   "do": "2026-12-31"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "karma-pies",
+   "gr": 1499,
+   "warunek": "",
+   "zrodlo": "Kaufland, oferta 28.12 do 31.12",
+   "od": "2026-12-28",
+   "do": "2026-12-31"
+  }
+ ],
+ "podejrzane": {}
+}
