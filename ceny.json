@@ -783,9 +783,9 @@
   {
    "siec": "dino",
    "produktId": "mandarynki",
-   "gr": 399,
-   "zrodlo": "Porównanie cen o2.pl, grudzień 2026",
-   "data": "2026-12-03"
+   "gr": 579,
+   "zrodlo": "Dino, strona sklepu",
+   "data": "2026-12-25"
   },
   {
    "siec": "kaufland",
@@ -1632,7 +1632,5 @@
    "do": "2026-12-31"
   }
  ],
- "podejrzane": {
-  "dino|mandarynki": 579
- }
+ "podejrzane": {}
 }
