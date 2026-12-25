@@ -1,5 +1,7 @@
 {
- "przeczytane": [],
+ "przeczytane": [
+  "/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12"
+ ],
  "ceny": [
   {
    "siec": "biedronka",
@@ -19,6 +21,13 @@
    "siec": "biedronka",
    "produktId": "brzoskwinie",
    "gr": 775,
+   "zrodlo": "Gazetka Biedronki od 22.12",
+   "data": "2026-12-22"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "chleb",
+   "gr": 399,
    "zrodlo": "Gazetka Biedronki od 22.12",
    "data": "2026-12-22"
   },

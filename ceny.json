@@ -1241,6 +1241,13 @@
    "gr": 289,
    "zrodlo": "Gazetka Biedronki od 22.12",
    "data": "2026-12-22"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "chleb",
+   "gr": 399,
+   "zrodlo": "Gazetka Biedronki od 22.12",
+   "data": "2026-12-22"
   }
  ],
  "promocje": [
