@@ -76,6 +76,49 @@ export function dino(html, dzis) {
   return { ofert, ceny, promocje: [] };
 }
 
+// Lidl: gazetka "stałe ceny" ma w środku tekst, ale bez układu strony. Cena musi się zgodzić z ceną za kilogram
+// i wielkością opakowania, więc przypadkowa liczba nie przejdzie. id, słowa na stronie, kg albo litry w opakowaniu.
+const LIDL = [
+  ['gouda-500', /pilos.*gouda.*xxl/i, 0.5], ['gouda-300', /pilos.*gouda/i, 0.3], ['edam-150', /pilos.*edam/i, 0.15], ['pizza', /pizza pieca kamiennego/i, 0.4], ['pierogi', /pierogi ruskie/i, 0.4], ['zapiekanka', /zapiekanka.*pieczarkami/i, 0.235],
+  ['hot-dog', /hot dog/i, 0.1], ['croissant', /croissant maślany/i, 0.06], ['pain-au-chocolat', /pain.*chocolat/i, 0.07], ['ketchup', /kania ketchup/i, 0.56], ['ketchup-kotlin', /kotlin/i, 0.45], ['ketchup-pudliszki', /pudliszki/i, 0.48], ['majonez-winiary', /winiary/i, 0.4],
+  ['oliwa', /oliwa/i, 0.5], ['margaryna-kasia', /kasia/i, 0.25], ['margaryna-delma', /delma/i, 0.5], ['margaryna-rama', /rama/i, 0.4], ['spaghetti', /combino.*spaghetti/i, 0.5], ['penne', /combino.*penne/i, 0.5], ['fusilli', /combino.*fusilli/i, 0.5], ['lasagne-makaron', /combino.*lasagne/i, 0.5], ['ryz', /ryż biały/i, 0.6],
+  ['lipton', /lipton ice tea/i, 1.5], ['ice-tea', /freeway ice tea/i, 1.5], ['oshee', /oshee/i, 0.555], ['platki-kukurydziane', /płatki.*kukurydziane/i, 0.5], ['platki-nestle', /nesquik/i, 0.6], ['pieguski', /pieguski/i, 0.135], ['delicje', /delicje/i, 0.147], ['markizy', /hit/i, 0.22], ['napoj-bialkowy', /napój wysokobiałkowy/i, 0.33],
+  // bez ceny jednostkowej: tylko potwierdzamy, że znana cena nadal jest na stronie z tym produktem
+  ['maka-tortowa', /tortowa/i, 0], ['maka-luksusowa', /luksusowa/i, 0], ['skrobia', /skrobia/i, 0], ['sok-pomaranczowy', /solevita sok 100%/i, 0], ['sok-jablkowy', /solevita sok 100%/i, 0], ['tymbark', /tymbark/i, 0], ['swiderki', /świderki/i, 0], ['papier-toaletowy', /papier toaletowy rumiankowy/i, 0], ['recznik-papierowy', /ręcznik papierowy.*big size/i, 0], ['kapsulki-vizir', /vizir/i, 0], ['plyn-lenor', /lenor/i, 0], ['platki-czekoladowe', /crownfield/i, 0], ['napoj-owsiany', /owsiany/i, 0], ['napoj-migdalowy', /migdałowy/i, 0], ['napoj-sojowy', /sojowy/i, 0],
+];
+export function lidl(gazetka, dzis, znane = new Map()) {
+  const ceny = [];
+  if (!(gazetka.offerStartDate <= dzis && dzis <= gazetka.offerEndDate)) return { ofert: 0, ceny, promocje: [] };
+  const strony = (gazetka.pages ?? []).map((x) => ({ t: x.keyWords ?? '', l: [...new Set(((x.keyWords ?? '').match(/(?<![\d,.%-])\d{2,5}(?=\*|\s|$)/g) ?? []).map(Number))] }));
+  for (const [id, slowa, kg] of LIDL) {
+    const byla = znane.get(`lidl|${id}`);
+    const kand = new Set(); let obnizka = false, jest = false;
+    for (const { t, l } of strony) {
+      if (!slowa.test(t)) continue;
+      if (l.includes(byla)) jest = true;
+      if (!kg) continue;
+      // Sery i batoniki mają czasem cenę za 100 g zamiast za kilogram.
+      for (const c of l) if (c >= 99 && c <= 6000 && c % 10 === 9 && l.some((u) => u !== c && (Math.abs(u - c / kg) <= 1 || (c / kg > 2000 && Math.abs(u - c / kg / 10) <= 0.6)))) { kand.add(c); obnizka ||= /nowa regularna/i.test(t); }
+    }
+    const k = [...kand].sort((a, b) => a - b);
+    const nowa = obnizka && k.length === 2 ? k[0] : k.length === 1 ? k[0] : (jest && (!kg || k.includes(byla)) && !(obnizka && k[0] < byla)) ? byla : 0;
+    if (nowa) ceny.push({ siec: 'lidl', produktId: id, gr: nowa, zrodlo: 'Gazetka Lidla, stałe ceny', data: dzis });
+  }
+  return { ofert: strony.filter((x) => x.l.length).length, ceny, promocje: [] };
+}
+async function pobierzLidla(pobierz, dzis, znane) {
+  const spis = await pobierz('https://www.lidl.pl/c/nasze-gazetki/s10008614');
+  const nazwy = [...new Set([...spis.matchAll(/\/l\/pl\/gazetki\/([\w-]+)/g)].map((m) => m[1]))].filter((n) => /rewolucja|niskie-ceny/.test(n));
+  if (!nazwy.length) throw new Error('nie ma teraz gazetki ze stałymi cenami');
+  const w = { ofert: 0, ceny: [], promocje: [] };
+  for (const n of nazwy.slice(0, 4)) {
+    const j = JSON.parse(await pobierz(`https://endpoints.leaflets.schwarz/v4/flyer?flyer_identifier=${n}&region_id=0&region_code=0`));
+    const x = lidl(j.flyer ?? j, dzis, znane);
+    w.ofert += x.ofert; w.ceny.push(...x.ceny);
+  }
+  return w;
+}
+
 const klucz = (x) => `${x.siec}|${x.produktId}`;
 /** Łączy nowe dane ze starymi. Podejrzane skoki odkłada na jedną noc: muszą powtórzyć się jutro. */
 export function polacz(stare, nowe, dzis) {
@@ -95,22 +138,31 @@ export function polacz(stare, nowe, dzis) {
   return { wynik: { wersja: 1, sprawdzone: dzis, ceny: [...ceny.values()], promocje: [...promocje.values()], podejrzane }, zmian };
 }
 
-const SKLEPY = [['Kaufland', 'https://sklep.kaufland.pl/oferta/przeglad.html', kaufland], ['Dino', 'https://marketdino.pl/kategoria/teraz-taniej', dino]];
+async function pobierz(url) {
+  const r = await fetch(url, { headers: { 'user-agent': 'Starczy/1.0 (nocne sprawdzanie cen, raz na dobe)', 'accept-language': 'pl' }, signal: AbortSignal.timeout(60_000) });
+  if (!r.ok) throw new Error(`HTTP ${r.status}`);
+  return r.text();
+}
+const SKLEPY = [
+  ['Kaufland', 20, async (dzis) => kaufland(await pobierz('https://sklep.kaufland.pl/oferta/przeglad.html'), dzis)],
+  ['Dino', 20, async (dzis) => dino(await pobierz('https://marketdino.pl/kategoria/teraz-taniej'), dzis)],
+  ['Lidl', 5, (dzis, znane) => pobierzLidla(pobierz, dzis, znane)],
+];
 
 async function noc() {
   const plik = new URL('./ceny.json', import.meta.url);
   const stare = JSON.parse(await readFile(plik, 'utf8'));
   const dzis = dzien();
+  const znane = new Map(stare.ceny.map((c) => [klucz(c), c.gr]));
   const nowe = { ceny: [], promocje: [] };
   let udane = 0;
-  for (const [nazwa, url, czytaj] of SKLEPY) {
+  for (const [nazwa, minimum, czytaj] of SKLEPY) {
     try {
-      const r = await fetch(url, { headers: { 'user-agent': 'Starczy/1.0 (nocne sprawdzanie cen, raz na dobe)', 'accept-language': 'pl' }, signal: AbortSignal.timeout(60_000) });
-      if (!r.ok) throw new Error(`HTTP ${r.status}`);
-      const w = czytaj(await r.text(), dzis);
-      if (w.ofert < 20) throw new Error(`tylko ${w.ofert} ofert, strona pewnie zmieniła wygląd`);
+      const w = await czytaj(dzis, znane);
+      if (w.ofert < minimum) throw new Error(`tylko ${w.ofert} ofert, strona pewnie zmieniła wygląd`);
       nowe.ceny.push(...w.ceny); nowe.promocje.push(...w.promocje); udane++;
       console.log(`${nazwa}: ${w.ofert} ofert, trafionych cen ${w.ceny.length}, promocji ${w.promocje.length}`);
+      for (const c of w.ceny) if (znane.get(klucz(c)) !== c.gr) console.log(`  zmiana ${c.produktId}: ${znane.get(klucz(c)) ?? 'brak'} -> ${c.gr}`);
     } catch (e) { console.log(`::warning::${nazwa}: nie udało się (${e.message}). Zostają poprzednie ceny.`); }
   }
   const { wynik, zmian } = polacz(stare, nowe, dzis);
