@@ -608,6 +608,7 @@
    "siec": "kaufland",
    "produktId": "kawa-rozpuszczalna",
    "gr": 3699,
+   "co": "Nescafé Classic Kawa rozpuszczalna",
    "zrodlo": "Kaufland, strona sklepu",
    "data": "2026-12-25"
   },
@@ -622,6 +623,7 @@
    "siec": "kaufland",
    "produktId": "udka",
    "gr": 1199,
+   "co": "Udo z kurczaka",
    "zrodlo": "Kaufland, strona sklepu",
    "data": "2026-12-25"
   },
@@ -629,6 +631,7 @@
    "siec": "kaufland",
    "produktId": "skrzydelka",
    "gr": 899,
+   "co": "Skrzydła z kurczaka",
    "zrodlo": "Kaufland, strona sklepu",
    "data": "2026-12-25"
   },
@@ -636,6 +639,7 @@
    "siec": "kaufland",
    "produktId": "cytryny",
    "gr": 599,
+   "co": "Cytryny",
    "zrodlo": "Kaufland, strona sklepu",
    "data": "2026-12-25"
   },
@@ -643,6 +647,7 @@
    "siec": "kaufland",
    "produktId": "awokado",
    "gr": 599,
+   "co": "Awokado zielone",
    "zrodlo": "Kaufland, strona sklepu",
    "data": "2026-12-25"
   },
@@ -650,6 +655,7 @@
    "siec": "kaufland",
    "produktId": "mango",
    "gr": 599,
+   "co": "Mango",
    "zrodlo": "Kaufland, strona sklepu",
    "data": "2026-12-25"
   },
@@ -657,6 +663,7 @@
    "siec": "kaufland",
    "produktId": "grejpfrut",
    "gr": 699,
+   "co": "Grejpfruty czerwone luzem",
    "zrodlo": "Kaufland, strona sklepu",
    "data": "2026-12-25"
   },
@@ -797,6 +804,7 @@
    "siec": "dino",
    "produktId": "mandarynki",
    "gr": 579,
+   "co": "Mandarynka kg",
    "zrodlo": "Dino, strona sklepu",
    "data": "2026-12-25"
   },
@@ -804,6 +812,7 @@
    "siec": "kaufland",
    "produktId": "jajka",
    "gr": 1149,
+   "co": "K-Stąd Takie Dobre Jaja z chowu ściółkowego",
    "zrodlo": "Kaufland, strona sklepu",
    "data": "2026-12-25"
   },
@@ -811,6 +820,7 @@
    "siec": "kaufland",
    "produktId": "filet-kurczak",
    "gr": 2470,
+   "co": "K-STOISKO MIĘSNE Filet z piersi kurczaka",
    "zrodlo": "Kaufland, strona sklepu",
    "data": "2026-12-25"
   },
@@ -818,6 +828,7 @@
    "siec": "kaufland",
    "produktId": "margaryna-rama",
    "gr": 999,
+   "co": "Rama Tłuszcz do smarowania",
    "zrodlo": "Kaufland, strona sklepu",
    "data": "2026-12-25"
   },
@@ -825,6 +836,7 @@
    "siec": "kaufland",
    "produktId": "pieguski",
    "gr": 699,
+   "co": "Milka Ciastka Pieguski",
    "zrodlo": "Kaufland, strona sklepu",
    "data": "2026-12-25"
   },
@@ -832,6 +844,7 @@
    "siec": "kaufland",
    "produktId": "markizy",
    "gr": 559,
+   "co": "Hit Markizy z kremem",
    "zrodlo": "Kaufland, strona sklepu",
    "data": "2026-12-25"
   },
@@ -839,6 +852,7 @@
    "siec": "kaufland",
    "produktId": "papier-toaletowy",
    "gr": 1379,
+   "co": "Foxy Papier toaletowy",
    "zrodlo": "Kaufland, strona sklepu",
    "data": "2026-12-25"
   },
@@ -846,6 +860,7 @@
    "siec": "kaufland",
    "produktId": "woda",
    "gr": 179,
+   "co": "Cisowianka Woda mineralna",
    "zrodlo": "Kaufland, strona sklepu",
    "data": "2026-12-25"
   },
@@ -860,6 +875,7 @@
    "siec": "kaufland",
    "produktId": "camembert",
    "gr": 699,
+   "co": "Turek Ser Camembert",
    "zrodlo": "Kaufland, strona sklepu",
    "data": "2026-12-25"
   },
@@ -867,6 +883,7 @@
    "siec": "kaufland",
    "produktId": "poledwiczka",
    "gr": 3299,
+   "co": "Polędwiczka wieprzowa",
    "zrodlo": "Kaufland, strona sklepu",
    "data": "2026-12-25"
   },
@@ -902,6 +919,7 @@
    "siec": "kaufland",
    "produktId": "ciasto-francuskie",
    "gr": 659,
+   "co": "Henglein Ciasto francuskie XXL",
    "zrodlo": "Kaufland, strona sklepu",
    "data": "2026-12-25"
   },
@@ -909,6 +927,7 @@
    "siec": "kaufland",
    "produktId": "tortilla",
    "gr": 419,
+   "co": "Dijo Tortilla grillowana lub wieloziarnista",
    "zrodlo": "Kaufland, strona sklepu",
    "data": "2026-12-25"
   },
@@ -916,6 +935,7 @@
    "siec": "kaufland",
    "produktId": "oreo",
    "gr": 599,
+   "co": "Oreo Ciastka markizy",
    "zrodlo": "Kaufland, strona sklepu",
    "data": "2026-12-25"
   },
@@ -923,6 +943,7 @@
    "siec": "kaufland",
    "produktId": "ciastka",
    "gr": 599,
+   "co": "Krakuski Ciastka",
    "zrodlo": "Kaufland, strona sklepu",
    "data": "2026-12-25"
   },
@@ -930,6 +951,7 @@
    "siec": "kaufland",
    "produktId": "baton",
    "gr": 359,
+   "co": "3Bit Baton",
    "zrodlo": "Kaufland, strona sklepu",
    "data": "2026-12-25"
   },
@@ -937,6 +959,7 @@
    "siec": "dino",
    "produktId": "baton",
    "gr": 399,
+   "co": "Baton Snickers, Twix, Mars",
    "zrodlo": "Dino, strona sklepu",
    "data": "2026-12-25"
   },
@@ -944,6 +967,7 @@
    "siec": "kaufland",
    "produktId": "chipsy",
    "gr": 899,
+   "co": "Doritos Nachosy",
    "zrodlo": "Kaufland, strona sklepu",
    "data": "2026-12-25"
   },
@@ -951,6 +975,7 @@
    "siec": "kaufland",
    "produktId": "prazynki",
    "gr": 659,
+   "co": "Peppies Prażynki",
    "zrodlo": "Kaufland, strona sklepu",
    "data": "2026-12-25"
   },
@@ -965,6 +990,7 @@
    "siec": "kaufland",
    "produktId": "pepsi",
    "gr": 1019,
+   "co": "Pepsi, Mirinda, 7Up Napój gazowany",
    "zrodlo": "Kaufland, strona sklepu",
    "data": "2026-12-25"
   },
@@ -979,6 +1005,7 @@
    "siec": "kaufland",
    "produktId": "inka",
    "gr": 649,
+   "co": "Inka Kawa zbożowa",
    "zrodlo": "Kaufland, strona sklepu",
    "data": "2026-12-25"
   },
@@ -986,6 +1013,7 @@
    "siec": "kaufland",
    "produktId": "szampon",
    "gr": 1699,
+   "co": "Elseve Szampon do włosów",
    "zrodlo": "Kaufland, strona sklepu",
    "data": "2026-12-25"
   },
@@ -993,6 +1021,7 @@
    "siec": "kaufland",
    "produktId": "mydlo-kostka",
    "gr": 199,
+   "co": "Luksja Mydło w kostce",
    "zrodlo": "Kaufland, strona sklepu",
    "data": "2026-12-25"
   },
@@ -1007,6 +1036,7 @@
    "siec": "kaufland",
    "produktId": "karma-kot",
    "gr": 2499,
+   "co": "Whiskas Karma dla kotów",
    "zrodlo": "Kaufland, strona sklepu",
    "data": "2026-12-25"
   },
@@ -1014,6 +1044,7 @@
    "siec": "kaufland",
    "produktId": "karma-pies",
    "gr": 2299,
+   "co": "Pedigree Karma dla psów",
    "zrodlo": "Kaufland, strona sklepu",
    "data": "2026-12-25"
   },
@@ -1205,6 +1236,7 @@
    "siec": "kaufland",
    "produktId": "mleko",
    "gr": 619,
+   "co": "Piątnica Mleko pełne",
    "zrodlo": "Kaufland, strona sklepu",
    "data": "2026-12-25"
   },
@@ -1212,6 +1244,7 @@
    "siec": "kaufland",
    "produktId": "jogurt-naturalny",
    "gr": 399,
+   "co": "Primo Jogurt naturalny",
    "zrodlo": "Kaufland, strona sklepu",
    "data": "2026-12-25"
   },
@@ -1219,6 +1252,7 @@
    "siec": "kaufland",
    "produktId": "tunczyk",
    "gr": 1099,
+   "co": "Graal Tuńczyk kawałkach",
    "zrodlo": "Kaufland, strona sklepu",
    "data": "2026-12-25"
   },
@@ -1226,6 +1260,7 @@
    "siec": "kaufland",
    "produktId": "chleb",
    "gr": 449,
+   "co": "Chleb typu włoskiego",
    "zrodlo": "Kaufland, strona sklepu",
    "data": "2026-12-25"
   },
@@ -1233,6 +1268,7 @@
    "siec": "kaufland",
    "produktId": "czekolada",
    "gr": 649,
+   "co": "Wawel Czekolada",
    "zrodlo": "Kaufland, strona sklepu",
    "data": "2026-12-25"
   },
@@ -1269,6 +1305,7 @@
    "siec": "dino",
    "produktId": "sok-jablkowy",
    "gr": 249,
+   "co": "Sok jabłkowy Wosana",
    "zrodlo": "Dino, strona sklepu",
    "data": "2026-12-25"
   },
@@ -1276,6 +1313,7 @@
    "siec": "dino",
    "produktId": "mleko",
    "gr": 449,
+   "co": "Mleko UHT 3,2% Łaciate",
    "zrodlo": "Dino, strona sklepu",
    "data": "2026-12-25"
   },
@@ -1283,6 +1321,7 @@
    "siec": "dino",
    "produktId": "salata",
    "gr": 599,
+   "co": "Sałata lodowa szt",
    "zrodlo": "Dino, strona sklepu",
    "data": "2026-12-25"
   },
@@ -1290,6 +1329,7 @@
    "siec": "dino",
    "produktId": "napoj-migdalowy",
    "gr": 499,
+   "co": "Napój migdałowy Plant White",
    "zrodlo": "Dino, strona sklepu",
    "data": "2026-12-25"
   },
@@ -1304,6 +1344,7 @@
    "siec": "kaufland",
    "produktId": "mini-pizza",
    "gr": 1099,
+   "co": "Dr. Oetker Mini pizza Minionki",
    "zrodlo": "Kaufland, strona sklepu",
    "data": "2026-12-25"
   },
@@ -1311,6 +1352,7 @@
    "siec": "kaufland",
    "produktId": "bagietka",
    "gr": 379,
+   "co": "K-Classic Bagietka",
    "zrodlo": "Kaufland, strona sklepu",
    "data": "2026-12-25"
   },
@@ -1318,6 +1360,7 @@
    "siec": "kaufland",
    "produktId": "sajgonki",
    "gr": 619,
+   "co": "Asia Cook Sajgonki",
    "zrodlo": "Kaufland, strona sklepu",
    "data": "2026-12-25"
   },
@@ -1325,6 +1368,7 @@
    "siec": "kaufland",
    "produktId": "kebab",
    "gr": 1299,
+   "co": "Nazar Kebab",
    "zrodlo": "Kaufland, strona sklepu",
    "data": "2026-12-25"
   },
@@ -1332,6 +1376,7 @@
    "siec": "kaufland",
    "produktId": "zapiekanka",
    "gr": 749,
+   "co": "SmakMak Zapiekanka Extra Long",
    "zrodlo": "Kaufland, strona sklepu",
    "data": "2026-12-25"
   },
@@ -1339,6 +1384,7 @@
    "siec": "kaufland",
    "produktId": "hot-dog",
    "gr": 299,
+   "co": "Hot dog",
    "zrodlo": "Kaufland, strona sklepu",
    "data": "2026-12-25"
   },
@@ -1346,6 +1392,7 @@
    "siec": "dino",
    "produktId": "danie-chinskie",
    "gr": 1199,
+   "co": "Danie kurczak po chińsku Goong",
    "zrodlo": "Dino, strona sklepu",
    "data": "2026-12-25"
   },
@@ -1353,6 +1400,7 @@
    "siec": "dino",
    "produktId": "paczek",
    "gr": 99,
+   "co": "Pączek z nadz wieloowocowym i pudrem",
    "zrodlo": "Dino, strona sklepu",
    "data": "2026-12-25"
   },
@@ -1826,6 +1874,7 @@
    "produktId": "jajka",
    "gr": 849,
    "warunek": "",
+   "co": "K-Stąd Takie Dobre Jaja z chowu ściółkowego",
    "zrodlo": "Kaufland, oferta 28.12 do 31.12",
    "od": "2026-12-28",
    "do": "2026-12-31"
@@ -1835,6 +1884,7 @@
    "produktId": "filet-kurczak",
    "gr": 1499,
    "warunek": "",
+   "co": "K-STOISKO MIĘSNE Filet z piersi kurczaka",
    "zrodlo": "Kaufland, oferta 28.12 do 31.12",
    "od": "2026-12-28",
    "do": "2026-12-31"
@@ -1844,6 +1894,7 @@
    "produktId": "margaryna-rama",
    "gr": 699,
    "warunek": "",
+   "co": "Rama Tłuszcz do smarowania",
    "zrodlo": "Kaufland, oferta 28.12 do 31.12",
    "od": "2026-12-28",
    "do": "2026-12-31"
@@ -1853,6 +1904,7 @@
    "produktId": "pieguski",
    "gr": 449,
    "warunek": "",
+   "co": "Milka Ciastka Pieguski",
    "zrodlo": "Kaufland, oferta 28.12 do 31.12",
    "od": "2026-12-28",
    "do": "2026-12-31"
@@ -1862,6 +1914,7 @@
    "produktId": "markizy",
    "gr": 399,
    "warunek": "",
+   "co": "Hit Markizy z kremem",
    "zrodlo": "Kaufland, oferta 28.12 do 31.12",
    "od": "2026-12-28",
    "do": "2026-12-31"
@@ -1871,6 +1924,7 @@
    "produktId": "papier-toaletowy",
    "gr": 899,
    "warunek": "",
+   "co": "Foxy Papier toaletowy",
    "zrodlo": "Kaufland, oferta 28.12 do 31.12",
    "od": "2026-12-28",
    "do": "2026-12-31"
@@ -1880,6 +1934,7 @@
    "produktId": "woda",
    "gr": 169,
    "warunek": "",
+   "co": "Cisowianka Woda mineralna",
    "zrodlo": "Kaufland, oferta 28.12 do 31.12",
    "od": "2026-12-28",
    "do": "2026-12-31"
@@ -1889,6 +1944,7 @@
    "produktId": "mandarynki",
    "gr": 599,
    "warunek": "",
+   "co": "Mandarynki luzem",
    "zrodlo": "Kaufland, oferta 28.12 do 31.12",
    "od": "2026-12-28",
    "do": "2026-12-31"
@@ -1898,6 +1954,7 @@
    "produktId": "majonez-winiary",
    "gr": 599,
    "warunek": "",
+   "co": "Winiary Majonez dekoracyjny",
    "zrodlo": "Kaufland, oferta 28.12 do 31.12",
    "od": "2026-12-28",
    "do": "2026-12-31"
@@ -1907,6 +1964,7 @@
    "produktId": "ketchup-kotlin",
    "gr": 499,
    "warunek": "",
+   "co": "Kotlin Ketchup",
    "zrodlo": "Kaufland, oferta 28.12 do 31.12",
    "od": "2026-12-28",
    "do": "2026-12-31"
@@ -1916,6 +1974,7 @@
    "produktId": "sok-jablkowy",
    "gr": 399,
    "warunek": "",
+   "co": "Tymbark Sok 100% jabłkowy",
    "zrodlo": "Kaufland, oferta 28.12 do 31.12",
    "od": "2026-12-28",
    "do": "2026-12-31"
@@ -1925,6 +1984,7 @@
    "produktId": "sok-pomaranczowy",
    "gr": 499,
    "warunek": "",
+   "co": "Hortex Sok 100% pomarańczowy",
    "zrodlo": "Kaufland, oferta 28.12 do 31.12",
    "od": "2026-12-28",
    "do": "2026-12-31"
@@ -1934,6 +1994,7 @@
    "produktId": "kawa-rozpuszczalna",
    "gr": 2399,
    "warunek": "",
+   "co": "Nescafé Classic Kawa rozpuszczalna",
    "zrodlo": "Kaufland, oferta 28.12 do 31.12",
    "od": "2026-12-28",
    "do": "2026-12-31"
@@ -1943,6 +2004,7 @@
    "produktId": "udka",
    "gr": 649,
    "warunek": "",
+   "co": "Udo z kurczaka",
    "zrodlo": "Kaufland, oferta 28.12 do 31.12",
    "od": "2026-12-28",
    "do": "2026-12-31"
@@ -1952,6 +2014,7 @@
    "produktId": "skrzydelka",
    "gr": 699,
    "warunek": "",
+   "co": "Skrzydła z kurczaka",
    "zrodlo": "Kaufland, oferta 28.12 do 31.12",
    "od": "2026-12-28",
    "do": "2026-12-31"
@@ -1961,6 +2024,7 @@
    "produktId": "cytryny",
    "gr": 399,
    "warunek": "",
+   "co": "Cytryny",
    "zrodlo": "Kaufland, oferta 28.12 do 31.12",
    "od": "2026-12-28",
    "do": "2026-12-31"
@@ -1970,6 +2034,7 @@
    "produktId": "awokado",
    "gr": 399,
    "warunek": "",
+   "co": "Awokado zielone",
    "zrodlo": "Kaufland, oferta 28.12 do 31.12",
    "od": "2026-12-28",
    "do": "2026-12-31"
@@ -1979,6 +2044,7 @@
    "produktId": "mango",
    "gr": 499,
    "warunek": "",
+   "co": "Mango",
    "zrodlo": "Kaufland, oferta 28.12 do 31.12",
    "od": "2026-12-28",
    "do": "2026-12-31"
@@ -1988,6 +2054,7 @@
    "produktId": "grejpfrut",
    "gr": 499,
    "warunek": "",
+   "co": "Grejpfruty czerwone luzem",
    "zrodlo": "Kaufland, oferta 28.12 do 31.12",
    "od": "2026-12-28",
    "do": "2026-12-31"
@@ -2006,6 +2073,7 @@
    "produktId": "camembert",
    "gr": 499,
    "warunek": "",
+   "co": "Turek Ser Camembert",
    "zrodlo": "Kaufland, oferta 28.12 do 31.12",
    "od": "2026-12-28",
    "do": "2026-12-31"
@@ -2015,6 +2083,7 @@
    "produktId": "poledwiczka",
    "gr": 2699,
    "warunek": "",
+   "co": "Polędwiczka wieprzowa",
    "zrodlo": "Kaufland, oferta 28.12 do 31.12",
    "od": "2026-12-28",
    "do": "2026-12-31"
@@ -2024,6 +2093,7 @@
    "produktId": "ciasto-francuskie",
    "gr": 389,
    "warunek": "",
+   "co": "Henglein Ciasto francuskie XXL",
    "zrodlo": "Kaufland, oferta 28.12 do 31.12",
    "od": "2026-12-28",
    "do": "2026-12-31"
@@ -2033,6 +2103,7 @@
    "produktId": "tortilla",
    "gr": 349,
    "warunek": "",
+   "co": "Dijo Tortilla grillowana lub wieloziarnista",
    "zrodlo": "Kaufland, oferta 28.12 do 31.12",
    "od": "2026-12-28",
    "do": "2026-12-31"
@@ -2051,6 +2122,7 @@
    "produktId": "oreo",
    "gr": 399,
    "warunek": "",
+   "co": "Oreo Ciastka markizy",
    "zrodlo": "Kaufland, oferta 28.12 do 31.12",
    "od": "2026-12-28",
    "do": "2026-12-31"
@@ -2060,6 +2132,7 @@
    "produktId": "ciastka",
    "gr": 349,
    "warunek": "",
+   "co": "Krakuski Ciastka",
    "zrodlo": "Kaufland, oferta 28.12 do 31.12",
    "od": "2026-12-28",
    "do": "2026-12-31"
@@ -2069,6 +2142,7 @@
    "produktId": "baton",
    "gr": 249,
    "warunek": "",
+   "co": "3Bit Baton",
    "zrodlo": "Kaufland, oferta 28.12 do 31.12",
    "od": "2026-12-28",
    "do": "2026-12-31"
@@ -2078,6 +2152,7 @@
    "produktId": "chipsy",
    "gr": 599,
    "warunek": "",
+   "co": "Doritos Nachosy",
    "zrodlo": "Kaufland, oferta 28.12 do 31.12",
    "od": "2026-12-28",
    "do": "2026-12-31"
@@ -2087,6 +2162,7 @@
    "produktId": "prazynki",
    "gr": 499,
    "warunek": "",
+   "co": "Peppies Prażynki",
    "zrodlo": "Kaufland, oferta 28.12 do 31.12",
    "od": "2026-12-28",
    "do": "2026-12-31"
@@ -2096,6 +2172,7 @@
    "produktId": "pepsi",
    "gr": 599,
    "warunek": "",
+   "co": "Pepsi, Mirinda, 7Up Napój gazowany",
    "zrodlo": "Kaufland, oferta 28.12 do 31.12",
    "od": "2026-12-28",
    "do": "2026-12-31"
@@ -2105,6 +2182,7 @@
    "produktId": "inka",
    "gr": 499,
    "warunek": "",
+   "co": "Inka Kawa zbożowa",
    "zrodlo": "Kaufland, oferta 28.12 do 31.12",
    "od": "2026-12-28",
    "do": "2026-12-31"
@@ -2114,6 +2192,7 @@
    "produktId": "szampon",
    "gr": 1499,
    "warunek": "",
+   "co": "Elseve Szampon do włosów",
    "zrodlo": "Kaufland, oferta 28.12 do 31.12",
    "od": "2026-12-28",
    "do": "2026-12-31"
@@ -2123,6 +2202,7 @@
    "produktId": "mydlo-kostka",
    "gr": 149,
    "warunek": "",
+   "co": "Luksja Mydło w kostce",
    "zrodlo": "Kaufland, oferta 28.12 do 31.12",
    "od": "2026-12-28",
    "do": "2026-12-31"
@@ -2132,6 +2212,7 @@
    "produktId": "pasta-blendamed",
    "gr": 599,
    "warunek": "",
+   "co": "Blend-A-Med Pasta do zębów",
    "zrodlo": "Kaufland, oferta 28.12 do 31.12",
    "od": "2026-12-28",
    "do": "2026-12-31"
@@ -2150,6 +2231,7 @@
    "produktId": "karma-kot",
    "gr": 1499,
    "warunek": "",
+   "co": "Whiskas Karma dla kotów",
    "zrodlo": "Kaufland, oferta 28.12 do 31.12",
    "od": "2026-12-28",
    "do": "2026-12-31"
@@ -2159,6 +2241,7 @@
    "produktId": "karma-pies",
    "gr": 1499,
    "warunek": "",
+   "co": "Pedigree Karma dla psów",
    "zrodlo": "Kaufland, oferta 28.12 do 31.12",
    "od": "2026-12-28",
    "do": "2026-12-31"
@@ -2168,6 +2251,7 @@
    "produktId": "mleko",
    "gr": 469,
    "warunek": "",
+   "co": "Piątnica Mleko pełne",
    "zrodlo": "Kaufland, oferta 28.12 do 31.12",
    "od": "2026-12-28",
    "do": "2026-12-31"
@@ -2177,6 +2261,7 @@
    "produktId": "jogurt-naturalny",
    "gr": 299,
    "warunek": "",
+   "co": "Primo Jogurt naturalny",
    "zrodlo": "Kaufland, oferta 28.12 do 31.12",
    "od": "2026-12-28",
    "do": "2026-12-31"
@@ -2186,6 +2271,7 @@
    "produktId": "tunczyk",
    "gr": 699,
    "warunek": "",
+   "co": "Graal Tuńczyk kawałkach",
    "zrodlo": "Kaufland, oferta 28.12 do 31.12",
    "od": "2026-12-28",
    "do": "2026-12-31"
@@ -2195,6 +2281,7 @@
    "produktId": "chleb",
    "gr": 349,
    "warunek": "",
+   "co": "Chleb typu włoskiego",
    "zrodlo": "Kaufland, oferta 28.12 do 31.12",
    "od": "2026-12-28",
    "do": "2026-12-31"
@@ -2204,6 +2291,7 @@
    "produktId": "czekolada",
    "gr": 449,
    "warunek": "",
+   "co": "Wawel Czekolada",
    "zrodlo": "Kaufland, oferta 28.12 do 31.12",
    "od": "2026-12-28",
    "do": "2026-12-31"
@@ -2213,6 +2301,7 @@
    "produktId": "mini-pizza",
    "gr": 699,
    "warunek": "",
+   "co": "Dr. Oetker Mini pizza Minionki",
    "zrodlo": "Kaufland, oferta 28.12 do 31.12",
    "od": "2026-12-28",
    "do": "2026-12-31"
@@ -2222,6 +2311,7 @@
    "produktId": "bagietka",
    "gr": 299,
    "warunek": "",
+   "co": "K-Classic Bagietka",
    "zrodlo": "Kaufland, oferta 28.12 do 31.12",
    "od": "2026-12-28",
    "do": "2026-12-31"
@@ -2231,6 +2321,7 @@
    "produktId": "sajgonki",
    "gr": 549,
    "warunek": "",
+   "co": "Asia Cook Sajgonki",
    "zrodlo": "Kaufland, oferta 28.12 do 31.12",
    "od": "2026-12-28",
    "do": "2026-12-31"
@@ -2240,6 +2331,7 @@
    "produktId": "kebab",
    "gr": 1099,
    "warunek": "",
+   "co": "Nazar Kebab",
    "zrodlo": "Kaufland, oferta 28.12 do 31.12",
    "od": "2026-12-28",
    "do": "2026-12-31"
@@ -2249,6 +2341,7 @@
    "produktId": "ramen",
    "gr": 1699,
    "warunek": "",
+   "co": "Asia4You Ramen, dwa rodzaje",
    "zrodlo": "Kaufland, oferta 28.12 do 31.12",
    "od": "2026-12-28",
    "do": "2026-12-31"
@@ -2258,6 +2351,7 @@
    "produktId": "zapiekanka",
    "gr": 499,
    "warunek": "",
+   "co": "SmakMak Zapiekanka Extra Long",
    "zrodlo": "Kaufland, oferta 28.12 do 31.12",
    "od": "2026-12-28",
    "do": "2026-12-31"
@@ -2267,6 +2361,7 @@
    "produktId": "hot-dog",
    "gr": 199,
    "warunek": "",
+   "co": "Hot dog",
    "zrodlo": "Kaufland, oferta 28.12 do 31.12",
    "od": "2026-12-28",
    "do": "2026-12-31"
