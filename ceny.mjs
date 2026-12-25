@@ -22,6 +22,7 @@ const REGULY = [
   ['twarog-sernikowy', /^twaróg sernikowy/i, /1 ?kg/], ['tymbark', /tymbark aseptic/i, /2 ?l/], ['kapusta-wloska', /^kapusta włoska/i, KG], ['cukier', /^cukier biały/i, /1 ?kg/],
   ['camembert', /ser camembert/i, /120 g/], ['poledwiczka', /^polędwiczka wieprzowa/i, KG], ['pasztet', /^pasztet drobiowy firmowy/i, /131 ?g/], ['metka', /^metka cebulowa/i, /200 ?g/], ['pierogi-500', /^pierogi ruskie/i, /500 ?g/], ['lody', /^lody .*śmietankowe/i, /1 ?l$/],
   ['ciasto-francuskie', /ciasto francuskie/i, /375 g/], ['tortilla', /tortilla/i, /250 g/], ['oreo', /^oreo ciastka/i, /157/], ['ciastka', /^krakuski/i, /201|200/], ['baton', /^(3bit|baton snickers)/i, /46 g|37 - 51 g/], ['chipsy', /^doritos/i, /180 g/], ['prazynki', /peppies/i, /100 ?g/],
+  ['hot-dog', /^hot dog$/i, /95 g/], ['zapiekanka', /zapiekanka extra long/i, /260 g/], ['bagietka', /^k-classic bagietka/i, /175 g/], ['mini-pizza', /mini pizza/i, /220 g/], ['kebab', /^nazar kebab/i, /200 g/], ['sajgonki', /sajgonki/i, /250 g/], ['ramen', /ramen/i, /400 g/], ['paczek', /^pączek z nadz/i, /70 ?g/], ['danie-chinskie', /po chińsku goong/i, /400 ?g/],
   ['chleb', /^chleb typu włoskiego/i, /500 g/], ['mleko', /^(piątnica mleko pełne|mleko uht 3,2%)/i, /1 ?l/], ['salata', /^sałata lodowa/i, /szt/], ['napoj-migdalowy', /^napój migdałowy/i, /1 ?l/], ['czekolada', /^wawel czekolada/i, /100/], ['jogurt-naturalny', /jogurt naturalny/i, /(370|400) g/], ['tunczyk', /^graal tuńczyk/i, /170 g/],
   ['pepsi', /^pepsi.*napój gazowany/i, /^2 l/], ['woda-gazowana', /^woda gaz\. mineral/i, /1,5 ?l/], ['inka', /^inka/i, /150 g/], ['szampon', /szampon do włosów/i, /400 ml/], ['mydlo-kostka', /mydło w kostce/i, /90 g/], ['pasta-blendamed', /blend-a-med/i, /75 ml/], ['karma-kot', /^whiskas/i, /12 x 85/], ['karma-pies', /^pedigree karma/i, /12 x 100/],
 ];
@@ -83,7 +84,7 @@ const LIDL = [
   ['gouda-500', /pilos.*gouda.*xxl/i, 0.5], ['gouda-300', /pilos.*gouda/i, 0.3], ['edam-150', /pilos.*edam/i, 0.15], ['pizza', /pizza pieca kamiennego/i, 0.4], ['pierogi', /pierogi ruskie/i, 0.4], ['zapiekanka', /zapiekanka.*pieczarkami/i, 0.235],
   ['hot-dog', /hot dog/i, 0.1], ['croissant', /croissant maślany/i, 0.06], ['pain-au-chocolat', /pain.*chocolat/i, 0.07], ['ketchup', /kania ketchup/i, 0.56], ['ketchup-kotlin', /kotlin/i, 0.45], ['ketchup-pudliszki', /pudliszki/i, 0.48], ['majonez-winiary', /winiary/i, 0.4],
   ['oliwa', /oliwa/i, 0.5], ['margaryna-kasia', /kasia/i, 0.25], ['margaryna-delma', /delma/i, 0.5], ['margaryna-rama', /rama/i, 0.4], ['spaghetti', /combino.*spaghetti/i, 0.5], ['penne', /combino.*penne/i, 0.5], ['fusilli', /combino.*fusilli/i, 0.5], ['lasagne-makaron', /combino.*lasagne/i, 0.5], ['ryz', /ryż biały/i, 0.6],
-  ['lipton', /lipton ice tea/i, 1.5], ['ice-tea', /freeway ice tea/i, 1.5], ['oshee', /oshee/i, 0.555], ['platki-kukurydziane', /płatki.*kukurydziane/i, 0.5], ['platki-nestle', /nesquik/i, 0.6], ['pieguski', /pieguski/i, 0.135], ['delicje', /delicje/i, 0.147], ['markizy', /hit/i, 0.22], ['napoj-bialkowy', /napój wysokobiałkowy/i, 0.33],
+  ['danie-gotowe', /kotlet mielony pur/i, 0.4], ['lipton', /lipton ice tea/i, 1.5], ['ice-tea', /freeway ice tea/i, 1.5], ['oshee', /oshee/i, 0.555], ['platki-kukurydziane', /płatki.*kukurydziane/i, 0.5], ['platki-nestle', /nesquik/i, 0.6], ['pieguski', /pieguski/i, 0.135], ['delicje', /delicje/i, 0.147], ['markizy', /hit/i, 0.22], ['napoj-bialkowy', /napój wysokobiałkowy/i, 0.33],
   // bez ceny jednostkowej: tylko potwierdzamy, że znana cena nadal jest na stronie z tym produktem
   ['maka-tortowa', /tortowa/i, 0], ['maka-luksusowa', /luksusowa/i, 0], ['skrobia', /skrobia/i, 0], ['sok-pomaranczowy', /solevita sok 100%/i, 0], ['sok-jablkowy', /solevita sok 100%/i, 0], ['tymbark', /tymbark/i, 0], ['swiderki', /świderki/i, 0], ['papier-toaletowy', /papier toaletowy rumiankowy/i, 0], ['recznik-papierowy', /ręcznik papierowy.*big size/i, 0], ['kapsulki-vizir', /vizir/i, 0], ['plyn-lenor', /lenor/i, 0], ['platki-czekoladowe', /crownfield/i, 0], ['napoj-owsiany', /owsiany/i, 0], ['napoj-migdalowy', /migdałowy/i, 0], ['napoj-sojowy', /sojowy/i, 0],
 ];
@@ -106,6 +107,51 @@ export function lidl(gazetka, dzis, znane = new Map()) {
     if (nowa) ceny.push({ siec: 'lidl', produktId: id, gr: nowa, zrodlo: 'Gazetka Lidla, stałe ceny', data: dzis });
   }
   return { ofert: strony.filter((x) => x.l.length).length, ceny, promocje: [] };
+}
+// Żabka: gazetka ma zwykły tekst, a w nim "cenę standardową" albo "cenę poza zestawem". Cen promocyjnych nie bierzemy jako zwykłych.
+// id, początek nazwy, sposób: s = cena standardowa, r = cena poza zestawem lub przed obniżką, j = z ceny za kilogram (gdy nie ma promocji)
+const ZABKA = [
+  ['hot-dog', 'Hot Dog(?: \\(| ?[-–] ?)r[oó][zż]ne', 's'], ['hot-dog-max', 'Hot Dog Max(?: \\(| ?[-–] ?)r[oó][zż]ne', 's'], ['burger', 'Burger \\(', 's'], ['frytki-porcja', 'Frytki 150 g', 's'], ['zapiekanka', 'Zapiekanka(?: [-–] różne rodzaje)? \\d', 's'], ['panini', 'Panini', 's'], ['tost', 'Tosty?', 's'],
+  ['kawa-na-wynos', 'Kawa 200 ml', 's'], ['cynamonka', 'Cynamonka', 's'], ['cola-05', 'Napój Coca-Cola (?:\\([^)]*\\) )?0,5 l', 's'], ['cola-033', 'Napój Coca-Cola (?:\\([^)]*\\) )?330 ml', 's'], ['pepsi-05', 'Napój Pepsi 0,5 l', 's'], ['lipton-05', 'Lipton Ice Tea 0,5 l', 's'],
+  ['prince-polo', 'Prince Polo XXL \\(', 's'], ['rogal-7days', 'Rogal 7Days', 's'], ['baton', 'Baton (?:Mars|Snickers)', 's'],
+  ['pizza-ciepla', 'Pizza Fat', 'r'], ['bagietka-kanapka', 'Bagietki Tomcio Paluch', 'r'], ['kanapka', 'Kanapki trójkąt', 'r'], ['bajgiel', 'Bajgle \\(', 'r'], ['donut', 'Donut', 'r'], ['bulka', 'Kajzerka premium', 'r'], ['banany', 'Banany 1 kg', 'r'], ['parowki', 'Parówki Berlinki Classic', 'r'],
+  ['chleb', 'Chleb Baltonowski', 'j'], ['croissant', 'Croissant', 'j'],
+];
+const zGr = (t) => gr(t);
+export function zabka(tekst, dzis) {
+  const t = tekst.replace(/\s+/g, ' ');
+  const o = /od (\d\d)\.(\d\d)(?:\.(\d{4}))?\s?(?:r\. ?)?(?:do|-|–) ?(\d\d)\.(\d\d)\.(\d{4})/.exec(t);
+  if (!o) return { ofert: 0, ceny: [], promocje: [] };
+  const doD = `${o[6]}-${o[5]}-${o[4]}`;
+  let od = `${o[3] ?? o[6]}-${o[2]}-${o[1]}`; if (od > doD) od = `${o[6] - 1}-${o[2]}-${o[1]}`;
+  if (!(od <= dzis && dzis <= doD)) return { ofert: 0, ceny: [], promocje: [] };
+  const zrodlo = `Gazetka Żabki od ${Number(o[1])}.${o[2]}`;
+  const ceny = [];
+  for (const [id, n, jak] of ZABKA) {
+    let w = 0;
+    if (jak === 's') w = zGr(new RegExp(`${n}(?:(?!cena standardowa|Cena|[.] [A-ZŻŚĆŁ]).){0,110}?cena standardowa:? ?(\\d+,\\d\\d)`).exec(t)?.[1]);
+    if (jak === 'r') w = zGr(new RegExp(`${n}(?:(?!poza zestawem:|przed obniżką:|Napój|Pizza p).){0,170}?(?:cena poza zestawem:|Cena przed obniżką:|\\(cena regularna\\):) ?(\\d+,\\d\\d)`).exec(t)?.[1]);
+    if (jak === 'j') { const m = new RegExp(`${n}(?:(?!zł).){0,40}? (\\d{2,4}) g; (\\d+,\\d\\d) zł/kg(?! cena poza)`).exec(t); if (m) w = Math.round((zGr(m[2]) * Number(m[1])) / 1000); }
+    if (w) ceny.push({ siec: 'zabka', produktId: id, gr: w, zrodlo, data: dzis });
+  }
+  const promocje = [];
+  if (/od poniedziałku do piątku w godzinach 6:00-10:00/.test(t)) for (const [id, n] of [['panini', 'Panini, różne rodzaje'], ['tost', 'Tosty, różne rodzaje']]) {
+    const w = zGr(new RegExp(`${n}[^z]{0,40}cena promocyjna 1 szt\\.: (\\d+,\\d\\d)`).exec(t)?.[1]);
+    if (w) promocje.push({ siec: 'zabka', produktId: id, gr: w, warunek: 'pn-pt od 6 do 10', zrodlo, od, do: doD });
+  }
+  return { ofert: (t.match(/zł\/kg/g) ?? []).length, ceny, promocje };
+}
+async function pobierzZabke(pobierz, dzis) {
+  const nazwy = new Set();
+  for (const s of ['promocyjna', 'spozywcza']) for (const m of (await pobierz(`https://www.zabka.pl/gazetka-${s}/`)).matchAll(/gazetka\.zabka\.pl\/([\w-]+)/g)) nazwy.add(m[1]);
+  const w = { ofert: 0, ceny: [], promocje: [] };
+  for (const n of [...nazwy].slice(0, 8)) {
+    const t = await pobierz(`https://gazetka.zabka.pl/${n}/spreads.json`).catch(() => null); // stare gazetki dają 404
+    if (!t) continue;
+    const x = zabka(JSON.parse(t).flatMap((s) => s.pages).map((p) => p.text ?? '').join(' ## '), dzis);
+    w.ofert += x.ofert; w.ceny.push(...x.ceny); w.promocje.push(...x.promocje);
+  }
+  return w;
 }
 async function pobierzLidla(pobierz, dzis, znane) {
   const spis = await pobierz('https://www.lidl.pl/c/nasze-gazetki/s10008614');
@@ -155,6 +201,7 @@ export function kursyNBP(tabela, zloto) {
 const SKLEPY = [
   ['Kaufland', 20, async (dzis) => kaufland(await pobierz('https://sklep.kaufland.pl/oferta/przeglad.html'), dzis)],
   ['Dino', 20, async (dzis) => dino(await pobierz('https://marketdino.pl/kategoria/teraz-taniej'), dzis)],
+  ['Żabka', 20, (dzis) => pobierzZabke(pobierz, dzis)],
   ['Lidl', 5, (dzis, znane) => pobierzLidla(pobierz, dzis, znane)],
 ];
 

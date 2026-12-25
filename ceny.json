@@ -1276,6 +1276,13 @@
    "gr": 499,
    "zrodlo": "Dino, strona sklepu",
    "data": "2026-12-25"
+  },
+  {
+   "siec": "lidl",
+   "produktId": "danie-gotowe",
+   "gr": 899,
+   "zrodlo": "Gazetka Lidla, stałe ceny",
+   "data": "2026-12-25"
   }
  ],
  "promocje": [
