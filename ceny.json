@@ -1,6 +1,6 @@
 {
  "wersja": 1,
- "sprawdzone": "2026-12-25",
+ "sprawdzone": "2026-12-26",
  "kursy": {
   "dzien": "2026-12-23",
   "USD": 4.1542,
@@ -29,7 +29,7 @@
    "produktId": "napoj-owsiany",
    "gr": 399,
    "zrodlo": "Gazetka Lidla, stałe ceny",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "lidl",
@@ -43,7 +43,7 @@
    "produktId": "napoj-sojowy",
    "gr": 399,
    "zrodlo": "Gazetka Lidla, stałe ceny",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "lidl",
@@ -114,7 +114,7 @@
    "produktId": "gouda-500",
    "gr": 1199,
    "zrodlo": "Gazetka Lidla, stałe ceny",
-   "data": "2026-12-25",
+   "data": "2026-12-26",
    "co": "Pilos"
   },
   {
@@ -129,7 +129,7 @@
    "produktId": "gouda-300",
    "gr": 849,
    "zrodlo": "Gazetka Lidla, stałe ceny",
-   "data": "2026-12-25",
+   "data": "2026-12-26",
    "co": "Pilos"
   },
   {
@@ -137,7 +137,7 @@
    "produktId": "edam-150",
    "gr": 449,
    "zrodlo": "Gazetka Lidla, stałe ceny",
-   "data": "2026-12-25",
+   "data": "2026-12-26",
    "co": "Pilos"
   },
   {
@@ -166,21 +166,21 @@
    "produktId": "napoj-bialkowy",
    "gr": 399,
    "zrodlo": "Gazetka Lidla, stałe ceny",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "lidl",
    "produktId": "croissant",
    "gr": 159,
    "zrodlo": "Gazetka Lidla, stałe ceny",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "lidl",
    "produktId": "pain-au-chocolat",
    "gr": 239,
    "zrodlo": "Gazetka Lidla, stałe ceny",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "lidl",
@@ -194,21 +194,21 @@
    "produktId": "maka-tortowa",
    "gr": 169,
    "zrodlo": "Gazetka Lidla, stałe ceny",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "lidl",
    "produktId": "maka-luksusowa",
    "gr": 179,
    "zrodlo": "Gazetka Lidla, stałe ceny",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "lidl",
    "produktId": "skrobia",
    "gr": 549,
    "zrodlo": "Gazetka Lidla, stałe ceny",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "lidl",
@@ -222,7 +222,7 @@
    "produktId": "spaghetti",
    "gr": 249,
    "zrodlo": "Gazetka Lidla, stałe ceny",
-   "data": "2026-12-25",
+   "data": "2026-12-26",
    "co": "Combino"
   },
   {
@@ -230,7 +230,7 @@
    "produktId": "penne",
    "gr": 299,
    "zrodlo": "Gazetka Lidla, stałe ceny",
-   "data": "2026-12-25",
+   "data": "2026-12-26",
    "co": "Combino"
   },
   {
@@ -238,7 +238,7 @@
    "produktId": "fusilli",
    "gr": 299,
    "zrodlo": "Gazetka Lidla, stałe ceny",
-   "data": "2026-12-25",
+   "data": "2026-12-26",
    "co": "Combino"
   },
   {
@@ -246,14 +246,14 @@
    "produktId": "swiderki",
    "gr": 379,
    "zrodlo": "Gazetka Lidla, stałe ceny",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "lidl",
    "produktId": "lasagne-makaron",
    "gr": 499,
    "zrodlo": "Gazetka Lidla, stałe ceny",
-   "data": "2026-12-25",
+   "data": "2026-12-26",
    "co": "Combino"
   },
   {
@@ -261,7 +261,7 @@
    "produktId": "ryz",
    "gr": 299,
    "zrodlo": "Gazetka Lidla, stałe ceny",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "lidl",
@@ -275,7 +275,7 @@
    "produktId": "oliwa",
    "gr": 2499,
    "zrodlo": "Gazetka Lidla, stałe ceny",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "lidl",
@@ -289,21 +289,21 @@
    "produktId": "margaryna-delma",
    "gr": 479,
    "zrodlo": "Gazetka Lidla, stałe ceny",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "lidl",
    "produktId": "margaryna-rama",
    "gr": 749,
    "zrodlo": "Gazetka Lidla, stałe ceny",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "lidl",
    "produktId": "ketchup",
    "gr": 349,
    "zrodlo": "Gazetka Lidla, stałe ceny",
-   "data": "2026-12-25",
+   "data": "2026-12-26",
    "co": "Kania"
   },
   {
@@ -311,14 +311,14 @@
    "produktId": "ketchup-pudliszki",
    "gr": 599,
    "zrodlo": "Gazetka Lidla, stałe ceny",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "lidl",
    "produktId": "ketchup-kotlin",
    "gr": 499,
    "zrodlo": "Gazetka Lidla, stałe ceny",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "lidl",
@@ -339,7 +339,7 @@
    "produktId": "majonez-winiary",
    "gr": 799,
    "zrodlo": "Gazetka Lidla, stałe ceny",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "lidl",
@@ -451,14 +451,14 @@
    "produktId": "pizza",
    "gr": 999,
    "zrodlo": "Gazetka Lidla, stałe ceny",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "lidl",
    "produktId": "pierogi",
    "gr": 599,
    "zrodlo": "Gazetka Lidla, stałe ceny",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "lidl",
@@ -479,14 +479,14 @@
    "produktId": "platki-kukurydziane",
    "gr": 449,
    "zrodlo": "Gazetka Lidla, stałe ceny",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "lidl",
    "produktId": "platki-czekoladowe",
    "gr": 649,
    "zrodlo": "Gazetka Lidla, stałe ceny",
-   "data": "2026-12-25",
+   "data": "2026-12-26",
    "co": "Crownfield"
   },
   {
@@ -494,14 +494,14 @@
    "produktId": "platki-nestle",
    "gr": 1599,
    "zrodlo": "Gazetka Lidla, stałe ceny",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "lidl",
    "produktId": "delicje",
    "gr": 499,
    "zrodlo": "Gazetka Lidla, stałe ceny",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "lidl",
@@ -515,14 +515,14 @@
    "produktId": "markizy",
    "gr": 499,
    "zrodlo": "Gazetka Lidla, stałe ceny",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "lidl",
    "produktId": "sok-pomaranczowy",
    "gr": 399,
    "zrodlo": "Gazetka Lidla, stałe ceny",
-   "data": "2026-12-25",
+   "data": "2026-12-26",
    "co": "Solevita"
   },
   {
@@ -530,7 +530,7 @@
    "produktId": "sok-jablkowy",
    "gr": 249,
    "zrodlo": "Gazetka Lidla, stałe ceny",
-   "data": "2026-12-25",
+   "data": "2026-12-26",
    "co": "Solevita"
   },
   {
@@ -538,7 +538,7 @@
    "produktId": "ice-tea",
    "gr": 299,
    "zrodlo": "Gazetka Lidla, stałe ceny",
-   "data": "2026-12-25",
+   "data": "2026-12-26",
    "co": "Freeway"
   },
   {
@@ -546,21 +546,21 @@
    "produktId": "lipton",
    "gr": 549,
    "zrodlo": "Gazetka Lidla, stałe ceny",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "lidl",
    "produktId": "tymbark",
    "gr": 349,
    "zrodlo": "Gazetka Lidla, stałe ceny",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "lidl",
    "produktId": "oshee",
    "gr": 379,
    "zrodlo": "Gazetka Lidla, stałe ceny",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "biedronka",
@@ -581,28 +581,28 @@
    "produktId": "papier-toaletowy",
    "gr": 799,
    "zrodlo": "Gazetka Lidla, stałe ceny",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "lidl",
    "produktId": "recznik-papierowy",
    "gr": 999,
    "zrodlo": "Gazetka Lidla, stałe ceny",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "lidl",
    "produktId": "kapsulki-vizir",
    "gr": 3999,
    "zrodlo": "Gazetka Lidla, stałe ceny",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "lidl",
    "produktId": "plyn-lenor",
    "gr": 1649,
    "zrodlo": "Gazetka Lidla, stałe ceny",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "kaufland",
@@ -610,7 +610,7 @@
    "gr": 3699,
    "co": "Nescafé Classic Kawa rozpuszczalna",
    "zrodlo": "Kaufland, strona sklepu",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "dino",
@@ -625,7 +625,7 @@
    "gr": 1199,
    "co": "Udo z kurczaka",
    "zrodlo": "Kaufland, strona sklepu",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "kaufland",
@@ -633,7 +633,7 @@
    "gr": 899,
    "co": "Skrzydła z kurczaka",
    "zrodlo": "Kaufland, strona sklepu",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "kaufland",
@@ -641,7 +641,7 @@
    "gr": 599,
    "co": "Cytryny",
    "zrodlo": "Kaufland, strona sklepu",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "kaufland",
@@ -649,7 +649,7 @@
    "gr": 599,
    "co": "Awokado zielone",
    "zrodlo": "Kaufland, strona sklepu",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "kaufland",
@@ -657,15 +657,15 @@
    "gr": 599,
    "co": "Mango",
    "zrodlo": "Kaufland, strona sklepu",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "kaufland",
    "produktId": "grejpfrut",
    "gr": 699,
-   "co": "Grejpfruty czerwone luzem",
+   "co": "Grejpfruty czerwone",
    "zrodlo": "Kaufland, strona sklepu",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "dino",
@@ -804,9 +804,9 @@
    "siec": "dino",
    "produktId": "mandarynki",
    "gr": 579,
-   "co": "Mandarynka kg",
+   "co": "Mandarynka",
    "zrodlo": "Dino, strona sklepu",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "kaufland",
@@ -814,7 +814,7 @@
    "gr": 1149,
    "co": "K-Stąd Takie Dobre Jaja z chowu ściółkowego",
    "zrodlo": "Kaufland, strona sklepu",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "kaufland",
@@ -822,7 +822,7 @@
    "gr": 2470,
    "co": "K-STOISKO MIĘSNE Filet z piersi kurczaka",
    "zrodlo": "Kaufland, strona sklepu",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "kaufland",
@@ -830,7 +830,7 @@
    "gr": 999,
    "co": "Rama Tłuszcz do smarowania",
    "zrodlo": "Kaufland, strona sklepu",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "kaufland",
@@ -838,7 +838,7 @@
    "gr": 699,
    "co": "Milka Ciastka Pieguski",
    "zrodlo": "Kaufland, strona sklepu",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "kaufland",
@@ -846,7 +846,7 @@
    "gr": 559,
    "co": "Hit Markizy z kremem",
    "zrodlo": "Kaufland, strona sklepu",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "kaufland",
@@ -854,7 +854,7 @@
    "gr": 1379,
    "co": "Foxy Papier toaletowy",
    "zrodlo": "Kaufland, strona sklepu",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "kaufland",
@@ -862,7 +862,7 @@
    "gr": 179,
    "co": "Cisowianka Woda mineralna",
    "zrodlo": "Kaufland, strona sklepu",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "kaufland",
@@ -877,7 +877,7 @@
    "gr": 699,
    "co": "Turek Ser Camembert",
    "zrodlo": "Kaufland, strona sklepu",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "kaufland",
@@ -885,7 +885,7 @@
    "gr": 3299,
    "co": "Polędwiczka wieprzowa",
    "zrodlo": "Kaufland, strona sklepu",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "dino",
@@ -921,7 +921,7 @@
    "gr": 659,
    "co": "Henglein Ciasto francuskie XXL",
    "zrodlo": "Kaufland, strona sklepu",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "kaufland",
@@ -929,7 +929,7 @@
    "gr": 419,
    "co": "Dijo Tortilla grillowana lub wieloziarnista",
    "zrodlo": "Kaufland, strona sklepu",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "kaufland",
@@ -937,7 +937,7 @@
    "gr": 599,
    "co": "Oreo Ciastka markizy",
    "zrodlo": "Kaufland, strona sklepu",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "kaufland",
@@ -945,7 +945,7 @@
    "gr": 599,
    "co": "Krakuski Ciastka",
    "zrodlo": "Kaufland, strona sklepu",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "kaufland",
@@ -953,7 +953,7 @@
    "gr": 359,
    "co": "3Bit Baton",
    "zrodlo": "Kaufland, strona sklepu",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "dino",
@@ -961,7 +961,7 @@
    "gr": 399,
    "co": "Baton Snickers, Twix, Mars",
    "zrodlo": "Dino, strona sklepu",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "kaufland",
@@ -969,7 +969,7 @@
    "gr": 899,
    "co": "Doritos Nachosy",
    "zrodlo": "Kaufland, strona sklepu",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "kaufland",
@@ -977,7 +977,7 @@
    "gr": 659,
    "co": "Peppies Prażynki",
    "zrodlo": "Kaufland, strona sklepu",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "dino",
@@ -992,7 +992,7 @@
    "gr": 1019,
    "co": "Pepsi, Mirinda, 7Up Napój gazowany",
    "zrodlo": "Kaufland, strona sklepu",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "dino",
@@ -1007,7 +1007,7 @@
    "gr": 649,
    "co": "Inka Kawa zbożowa",
    "zrodlo": "Kaufland, strona sklepu",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "kaufland",
@@ -1015,7 +1015,7 @@
    "gr": 1699,
    "co": "Elseve Szampon do włosów",
    "zrodlo": "Kaufland, strona sklepu",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "kaufland",
@@ -1023,7 +1023,7 @@
    "gr": 199,
    "co": "Luksja Mydło w kostce",
    "zrodlo": "Kaufland, strona sklepu",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "kaufland",
@@ -1038,7 +1038,7 @@
    "gr": 2499,
    "co": "Whiskas Karma dla kotów",
    "zrodlo": "Kaufland, strona sklepu",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "kaufland",
@@ -1046,7 +1046,7 @@
    "gr": 2299,
    "co": "Pedigree Karma dla psów",
    "zrodlo": "Kaufland, strona sklepu",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "biedronka",
@@ -1238,7 +1238,7 @@
    "gr": 619,
    "co": "Piątnica Mleko pełne",
    "zrodlo": "Kaufland, strona sklepu",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "kaufland",
@@ -1246,7 +1246,7 @@
    "gr": 399,
    "co": "Primo Jogurt naturalny",
    "zrodlo": "Kaufland, strona sklepu",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "kaufland",
@@ -1254,7 +1254,7 @@
    "gr": 1099,
    "co": "Graal Tuńczyk kawałkach",
    "zrodlo": "Kaufland, strona sklepu",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "kaufland",
@@ -1262,7 +1262,7 @@
    "gr": 449,
    "co": "Chleb typu włoskiego",
    "zrodlo": "Kaufland, strona sklepu",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "kaufland",
@@ -1270,7 +1270,7 @@
    "gr": 649,
    "co": "Wawel Czekolada",
    "zrodlo": "Kaufland, strona sklepu",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "biedronka",
@@ -1307,7 +1307,7 @@
    "gr": 249,
    "co": "Sok jabłkowy Wosana",
    "zrodlo": "Dino, strona sklepu",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "dino",
@@ -1315,15 +1315,15 @@
    "gr": 449,
    "co": "Mleko UHT 3,2% Łaciate",
    "zrodlo": "Dino, strona sklepu",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "dino",
    "produktId": "salata",
    "gr": 599,
-   "co": "Sałata lodowa szt",
+   "co": "Sałata lodowa",
    "zrodlo": "Dino, strona sklepu",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "dino",
@@ -1331,14 +1331,14 @@
    "gr": 499,
    "co": "Napój migdałowy Plant White",
    "zrodlo": "Dino, strona sklepu",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "lidl",
    "produktId": "danie-gotowe",
    "gr": 899,
    "zrodlo": "Gazetka Lidla, stałe ceny",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "kaufland",
@@ -1346,7 +1346,7 @@
    "gr": 1099,
    "co": "Dr. Oetker Mini pizza Minionki",
    "zrodlo": "Kaufland, strona sklepu",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "kaufland",
@@ -1354,7 +1354,7 @@
    "gr": 379,
    "co": "K-Classic Bagietka",
    "zrodlo": "Kaufland, strona sklepu",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "kaufland",
@@ -1362,7 +1362,7 @@
    "gr": 619,
    "co": "Asia Cook Sajgonki",
    "zrodlo": "Kaufland, strona sklepu",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "kaufland",
@@ -1370,7 +1370,7 @@
    "gr": 1299,
    "co": "Nazar Kebab",
    "zrodlo": "Kaufland, strona sklepu",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "kaufland",
@@ -1378,7 +1378,7 @@
    "gr": 749,
    "co": "SmakMak Zapiekanka Extra Long",
    "zrodlo": "Kaufland, strona sklepu",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "kaufland",
@@ -1386,7 +1386,7 @@
    "gr": 299,
    "co": "Hot dog",
    "zrodlo": "Kaufland, strona sklepu",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "dino",
@@ -1394,7 +1394,7 @@
    "gr": 1199,
    "co": "Danie kurczak po chińsku Goong",
    "zrodlo": "Dino, strona sklepu",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "dino",
@@ -1402,175 +1402,175 @@
    "gr": 99,
    "co": "Pączek z nadz wieloowocowym i pudrem",
    "zrodlo": "Dino, strona sklepu",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "zabka",
    "produktId": "hot-dog",
    "gr": 750,
    "zrodlo": "Gazetka Żabki od 16.12",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "zabka",
    "produktId": "hot-dog-max",
    "gr": 950,
    "zrodlo": "Gazetka Żabki od 16.12",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "zabka",
    "produktId": "burger",
    "gr": 999,
    "zrodlo": "Gazetka Żabki od 16.12",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "zabka",
    "produktId": "frytki-porcja",
    "gr": 799,
    "zrodlo": "Gazetka Żabki od 16.12",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "zabka",
    "produktId": "zapiekanka",
    "gr": 1150,
    "zrodlo": "Gazetka Żabki od 16.12",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "zabka",
    "produktId": "kawa-na-wynos",
    "gr": 950,
    "zrodlo": "Gazetka Żabki od 16.12",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "zabka",
    "produktId": "cynamonka",
    "gr": 399,
    "zrodlo": "Gazetka Żabki od 16.12",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "zabka",
    "produktId": "cola-05",
    "gr": 699,
    "zrodlo": "Gazetka Żabki od 16.12",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "zabka",
    "produktId": "cola-033",
    "gr": 560,
    "zrodlo": "Gazetka Żabki od 16.12",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "zabka",
    "produktId": "pepsi-05",
    "gr": 599,
    "zrodlo": "Gazetka Żabki od 16.12",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "zabka",
    "produktId": "lipton-05",
    "gr": 560,
    "zrodlo": "Gazetka Żabki od 16.12",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "zabka",
    "produktId": "prince-polo",
    "gr": 340,
    "zrodlo": "Gazetka Żabki od 16.12",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "zabka",
    "produktId": "rogal-7days",
    "gr": 350,
    "zrodlo": "Gazetka Żabki od 16.12",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "zabka",
    "produktId": "baton",
    "gr": 550,
    "zrodlo": "Gazetka Żabki od 16.12",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "zabka",
    "produktId": "pizza-ciepla",
    "gr": 2499,
    "zrodlo": "Gazetka Żabki od 16.12",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "zabka",
    "produktId": "bagietka-kanapka",
    "gr": 1299,
    "zrodlo": "Gazetka Żabki od 16.12",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "zabka",
    "produktId": "kanapka",
    "gr": 1299,
    "zrodlo": "Gazetka Żabki od 16.12",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "zabka",
    "produktId": "bajgiel",
    "gr": 1299,
    "zrodlo": "Gazetka Żabki od 16.12",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "zabka",
    "produktId": "donut",
    "gr": 450,
    "zrodlo": "Gazetka Żabki od 16.12",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "zabka",
    "produktId": "croissant",
    "gr": 199,
    "zrodlo": "Gazetka Żabki od 16.12",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "zabka",
    "produktId": "bulka",
    "gr": 69,
    "zrodlo": "Gazetka Żabki od 16.12",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "zabka",
    "produktId": "banany",
    "gr": 799,
    "zrodlo": "Gazetka Żabki od 16.12",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "zabka",
    "produktId": "parowki",
    "gr": 799,
    "zrodlo": "Gazetka Żabki od 16.12",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "zabka",
    "produktId": "chleb",
    "gr": 450,
    "zrodlo": "Gazetka Żabki od 16.12",
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   {
    "siec": "biedronka",
@@ -1944,7 +1944,7 @@
    "produktId": "mandarynki",
    "gr": 599,
    "warunek": "",
-   "co": "Mandarynki luzem",
+   "co": "Mandarynki",
    "zrodlo": "Kaufland, oferta 28.12 do 31.12",
    "od": "2026-12-28",
    "do": "2026-12-31"
@@ -2054,7 +2054,7 @@
    "produktId": "grejpfrut",
    "gr": 499,
    "warunek": "",
-   "co": "Grejpfruty czerwone luzem",
+   "co": "Grejpfruty czerwone",
    "zrodlo": "Kaufland, oferta 28.12 do 31.12",
    "od": "2026-12-28",
    "do": "2026-12-31"
