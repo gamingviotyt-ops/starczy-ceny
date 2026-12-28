@@ -867,9 +867,10 @@
   {
    "siec": "kaufland",
    "produktId": "szynka-plastry",
-   "gr": 999,
+   "gr": 1149,
+   "co": "Krakus Szynka od Szwagra",
    "zrodlo": "Kaufland, strona sklepu",
-   "data": "2026-12-25"
+   "data": "2026-12-28"
   },
   {
    "siec": "kaufland",
@@ -1029,8 +1030,9 @@
    "siec": "kaufland",
    "produktId": "kapsulki-zmywarka",
    "gr": 6749,
+   "co": "Somat Kapsułki do zmywarki",
    "zrodlo": "Kaufland, strona sklepu",
-   "data": "2026-12-25"
+   "data": "2026-12-28"
   },
   {
    "siec": "kaufland",
@@ -1880,6 +1882,66 @@
    "gr": 599,
    "zrodlo": "Gazetka Biedronki od 28.12",
    "data": "2026-12-28"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "miod",
+   "gr": 2599,
+   "co": "Pszczelarz Kozacki Miód wielokwiatowy",
+   "zrodlo": "Kaufland, strona sklepu",
+   "data": "2026-12-28"
+  },
+  {
+   "siec": "dino",
+   "produktId": "ice-tea",
+   "gr": 449,
+   "co": "Napój niegaz. herbaciany peach Nestea",
+   "zrodlo": "Dino, strona sklepu",
+   "data": "2026-12-28"
+  },
+  {
+   "siec": "dino",
+   "produktId": "oshee",
+   "gr": 379,
+   "co": "Woda niegaz. witamin. magnez Oshee",
+   "zrodlo": "Dino, strona sklepu",
+   "data": "2026-12-28"
+  },
+  {
+   "siec": "dino",
+   "produktId": "herbata",
+   "gr": 499,
+   "co": "Herbata czarna ekspresowa Minutka 100x1",
+   "zrodlo": "Dino, strona sklepu",
+   "data": "2026-12-28"
+  },
+  {
+   "siec": "zabka",
+   "produktId": "markizy",
+   "gr": 750,
+   "zrodlo": "Gazetka Żabki od 16.12",
+   "data": "2026-12-28"
+  },
+  {
+   "siec": "zabka",
+   "produktId": "tymbark",
+   "gr": 630,
+   "zrodlo": "Gazetka Żabki od 16.12",
+   "data": "2026-12-28"
+  },
+  {
+   "siec": "zabka",
+   "produktId": "cola",
+   "gr": 1150,
+   "zrodlo": "Gazetka Żabki od 16.12",
+   "data": "2026-12-28"
+  },
+  {
+   "siec": "zabka",
+   "produktId": "lipton",
+   "gr": 799,
+   "zrodlo": "Gazetka Żabki od 16.12",
+   "data": "2026-12-28"
   }
  ],
  "promocje": [
@@ -2078,6 +2140,7 @@
    "produktId": "szynka-plastry",
    "gr": 799,
    "warunek": "",
+   "co": "Krakus Szynka od Szwagra",
    "zrodlo": "Kaufland, oferta 28.12 do 31.12",
    "od": "2026-12-28",
    "do": "2026-12-31"
@@ -2127,6 +2190,7 @@
    "produktId": "miod",
    "gr": 1999,
    "warunek": "",
+   "co": "Pszczelarz Kozacki Miód wielokwiatowy",
    "zrodlo": "Kaufland, oferta 28.12 do 31.12",
    "od": "2026-12-28",
    "do": "2026-12-31"
@@ -2236,6 +2300,7 @@
    "produktId": "kapsulki-zmywarka",
    "gr": 4999,
    "warunek": "",
+   "co": "Somat Kapsułki do zmywarki",
    "zrodlo": "Kaufland, oferta 28.12 do 31.12",
    "od": "2026-12-28",
    "do": "2026-12-31"
@@ -2397,6 +2462,26 @@
    "zrodlo": "Gazetka Żabki od 16.12",
    "od": "2026-12-16",
    "do": "2026-12-29"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "ice-tea",
+   "gr": 399,
+   "warunek": "",
+   "co": "Nestea Ice Tea Napój herbaciany",
+   "zrodlo": "Kaufland, oferta 28.12 do 31.12",
+   "od": "2026-12-28",
+   "do": "2026-12-31"
+  },
+  {
+   "siec": "kaufland",
+   "produktId": "recznik-papierowy",
+   "gr": 899,
+   "warunek": "",
+   "co": "KaROLKA Ręcznik papierowy",
+   "zrodlo": "Kaufland, oferta 28.12 do 31.12",
+   "od": "2026-12-28",
+   "do": "2026-12-31"
   }
  ],
  "podejrzane": {}
