@@ -25,6 +25,8 @@ const REGULY = [
   ['hot-dog', /^hot dog$/i, /95 g/], ['zapiekanka', /zapiekanka extra long/i, /260 g/], ['bagietka', /^k-classic bagietka/i, /175 g/], ['mini-pizza', /mini pizza/i, /220 g/], ['kebab', /^nazar kebab/i, /200 g/], ['sajgonki', /sajgonki/i, /250 g/], ['ramen', /ramen/i, /400 g/], ['paczek', /^pączek z nadz/i, /70 ?g/], ['danie-chinskie', /po chińsku goong/i, /400 ?g/],
   ['chleb', /^chleb typu włoskiego/i, /500 g/], ['mleko', /^(piątnica mleko pełne|mleko uht 3,2%)/i, /1 ?l/], ['salata', /^sałata lodowa/i, /szt/], ['napoj-migdalowy', /^napój migdałowy/i, /1 ?l/], ['czekolada', /^wawel czekolada/i, /100/], ['jogurt-naturalny', /jogurt naturalny/i, /(370|400) g/], ['tunczyk', /^graal tuńczyk/i, /170 g/],
   ['pepsi', /^pepsi.*napój gazowany/i, /^2 l/], ['woda-gazowana', /^woda gaz\. mineral/i, /1,5 ?l/], ['inka', /^inka/i, /150 g/], ['szampon', /szampon do włosów/i, /400 ml/], ['mydlo-kostka', /mydło w kostce/i, /90 g/], ['pasta-blendamed', /blend-a-med/i, /75 ml/], ['karma-kot', /^whiskas/i, /12 x 85/], ['karma-pies', /^pedigree karma/i, /12 x 100/],
+  ['kapsulki-zmywarka', /^somat kapsułki do zmywarki/i, /54 szt/], ['recznik-papierowy', /^karolka ręcznik papierowy/i, /^1 rolka/], ['miod', /miód wielokwiatowy/i, /1300 g/], ['szynka-plastry', /^krakus szynka od szwagra/i, /150 g/],
+  ['ice-tea', /(^nestea ice tea|herbaciany .*nestea)/i, /1,5 ?l/], ['herbata', /^herbata czarna ekspresowa .* 100x/i, /100x/], ['oshee', /^woda .*oshee/i, /0,555 ?l/],
 ];
 export const dopasuj = (nazwa, opak) => REGULY.find(([, n, o]) => n.test(nazwa) && o.test(opak))?.[0] ?? null;
 
@@ -132,6 +134,7 @@ const ZABKA = [
   ['kawa-na-wynos', 'Kawa 200 ml', 's'], ['cynamonka', 'Cynamonka', 's'], ['cola-05', 'Napój Coca-Cola (?:\\([^)]*\\) )?0,5 l', 's'], ['cola-033', 'Napój Coca-Cola (?:\\([^)]*\\) )?330 ml', 's'], ['pepsi-05', 'Napój Pepsi 0,5 l', 's'], ['lipton-05', 'Lipton Ice Tea 0,5 l', 's'],
   ['prince-polo', 'Prince Polo XXL \\(', 's'], ['rogal-7days', 'Rogal 7Days', 's'], ['baton', 'Baton (?:Mars|Snickers)', 's'],
   ['pizza-ciepla', 'Pizza Fat', 'r'], ['bagietka-kanapka', 'Bagietki Tomcio Paluch', 'r'], ['kanapka', 'Kanapki trójkąt', 'r'], ['bajgiel', 'Bajgle \\(', 'r'], ['donut', 'Donut', 'r'], ['bulka', 'Kajzerka premium', 'r'], ['banany', 'Banany 1 kg', 'r'], ['parowki', 'Parówki Berlinki Classic', 'r'],
+  ['markizy', 'Ciastka markizy Hit [^;]{0,40}220 g;', 'r'], ['tymbark', 'Napój Tymbark [^;]{0,60}2 l;', 'r'], ['cola', 'Napój Coca-Cola [^;]{0,80}1,5 l;', 'r'], ['lipton', 'Napój Lipton Ice Tea [^;]{0,60}1,5 l;', 'r'],
   ['chleb', 'Chleb Baltonowski', 'j'], ['croissant', 'Croissant', 'j'],
 ];
 export function zabka(tekst, dzis) {
