@@ -1,5 +1,5 @@
 // Nocne sprawdzanie cen. Działa sam na GitHubie, bez kluczy i bez AI.
-// Czyta oficjalne strony Kauflandu, Lidla i Dino oraz to, co biedronka.py wyczytał z gazetki, i poprawia ceny.json. Apka pobiera ten plik przy otwarciu.
+// Czyta oficjalne strony Kauflandu, Dino, Żabki i Lidla oraz to, co biedronka.py wyczytał z gazetki, i poprawia ceny.json. Apka pobiera ten plik przy otwarciu.
 import { readFile, writeFile } from 'node:fs/promises';
 import { pathToFileURL } from 'node:url';
 
@@ -28,6 +28,10 @@ const REGULY = [
 ];
 export const dopasuj = (nazwa, opak) => REGULY.find(([, n, o]) => n.test(nazwa) && o.test(opak))?.[0] ?? null;
 
+const pusty = () => ({ ofert: 0, ceny: [], promocje: [] });
+/** Dokłada wynik jednej gazetki do zbiorczego. */
+const dolicz = (suma, x) => { suma.ofert += x.ofert; suma.ceny.push(...x.ceny); suma.promocje.push(...x.promocje); };
+
 /** Wycina obiekty JSON zaczynające się od podanego początku, z uwzględnieniem napisów i zagnieżdżeń. */
 export function obiekty(html, poczatek) {
   const wynik = [];
@@ -45,7 +49,8 @@ export function obiekty(html, poczatek) {
 /** Nazwa z gazetki do pokazania w apce: bez rozmiaru opakowania i krótka. */
 export const ladna = (n) => {
   const x = n.replace(/\s+/g, ' ').replace(/[,\s]*\b\d+([.,]\d+)?\s?(kg|g|ml|l|szt\.?)$/i, '').trim();
-  const y = x.replace(/ (kg|szt|luzem)$/i, '').length <= 48 ? x.replace(/ (kg|szt|luzem)$/i, '') : x.slice(0, 48).replace(/\s\S*$/, '');
+  const bez = x.replace(/ (kg|szt|luzem)$/i, '');
+  const y = bez.length <= 48 ? bez : x.slice(0, 48).replace(/\s\S*$/, '');
   return y.replace(/^\p{Lu}{4,}/u, (w) => w[0] + w.slice(1).toLowerCase());
 };
 export function kaufland(html, dzis) {
@@ -77,7 +82,7 @@ export function dino(html, dzis) {
     const kand = w.slice(Math.max(0, ko - 3), ko).filter((x) => /\p{L}{3}/u.test(x) && !/^(PRZY ZAKUPIE|SZTUK|ZA SZT|GRATIS|CENA)/i.test(x));
     for (const [n, o] of [[kand.at(-1), kand.at(-1)], [kand.at(-2), kand.at(-1)], [kand.at(-1), w[ko - 1]]]) {
       if (!n) continue;
-      const id = dopasuj(n.replace(/\s(szt|kg)$/, (x) => x), o ?? '') ?? (/schłodzon/.test(n) ? dopasuj(n, '1 kg') : null);
+      const id = dopasuj(n, o ?? '') ?? (/schłodzon/.test(n) ? dopasuj(n, '1 kg') : null);
       if (id) { ceny.push({ siec: 'dino', produktId: id, gr: gr(c[1]), co: ladna(n), zrodlo: 'Dino, strona sklepu', data: dzis }); break; }
     }
   }
@@ -102,7 +107,7 @@ const MARKA = {
 export const zMarka = (c) => { const co = c.co ?? MARKA[c.siec]?.[c.produktId]; return co && /^Gazetka (Lidla|Biedronki)/.test(c.zrodlo) ? { ...c, co } : c; };
 export function lidl(gazetka, dzis, znane = new Map()) {
   const ceny = [];
-  if (!(gazetka.offerStartDate <= dzis && dzis <= gazetka.offerEndDate)) return { ofert: 0, ceny, promocje: [] };
+  if (!(gazetka.offerStartDate <= dzis && dzis <= gazetka.offerEndDate)) return pusty();
   const strony = (gazetka.pages ?? []).map((x) => ({ t: x.keyWords ?? '', l: [...new Set(((x.keyWords ?? '').match(/(?<![\d,.%-])\d{2,5}(?=\*|\s|$)/g) ?? []).map(Number))], stare: new Set(((x.keyWords ?? '').match(/\d{2,5}(?=\*)/g) ?? []).map(Number)) })); // gwiazdka = dawna cena
   for (const [id, slowa, kg] of LIDL) {
     const byla = znane.get(`lidl|${id}`);
@@ -129,26 +134,25 @@ const ZABKA = [
   ['pizza-ciepla', 'Pizza Fat', 'r'], ['bagietka-kanapka', 'Bagietki Tomcio Paluch', 'r'], ['kanapka', 'Kanapki trójkąt', 'r'], ['bajgiel', 'Bajgle \\(', 'r'], ['donut', 'Donut', 'r'], ['bulka', 'Kajzerka premium', 'r'], ['banany', 'Banany 1 kg', 'r'], ['parowki', 'Parówki Berlinki Classic', 'r'],
   ['chleb', 'Chleb Baltonowski', 'j'], ['croissant', 'Croissant', 'j'],
 ];
-const zGr = (t) => gr(t);
 export function zabka(tekst, dzis) {
   const t = tekst.replace(/\s+/g, ' ');
   const o = /od (\d\d)\.(\d\d)(?:\.(\d{4}))?\s?(?:r\. ?)?(?:do|-|–) ?(\d\d)\.(\d\d)\.(\d{4})/.exec(t);
-  if (!o) return { ofert: 0, ceny: [], promocje: [] };
+  if (!o) return pusty();
   const doD = `${o[6]}-${o[5]}-${o[4]}`;
   let od = `${o[3] ?? o[6]}-${o[2]}-${o[1]}`; if (od > doD) od = `${o[6] - 1}-${o[2]}-${o[1]}`;
-  if (!(od <= dzis && dzis <= doD)) return { ofert: 0, ceny: [], promocje: [] };
+  if (!(od <= dzis && dzis <= doD)) return pusty();
   const zrodlo = `Gazetka Żabki od ${Number(o[1])}.${o[2]}`;
   const ceny = [];
   for (const [id, n, jak] of ZABKA) {
     let w = 0;
-    if (jak === 's') w = zGr(new RegExp(`${n}(?:(?!cena standardowa|Cena|[.] [A-ZŻŚĆŁ]).){0,110}?cena standardowa:? ?(\\d+,\\d\\d)`).exec(t)?.[1]);
-    if (jak === 'r') w = zGr(new RegExp(`${n}(?:(?!poza zestawem:|przed obniżką:|Napój|Pizza p).){0,170}?(?:cena poza zestawem:|Cena przed obniżką:|\\(cena regularna\\):) ?(\\d+,\\d\\d)`).exec(t)?.[1]);
-    if (jak === 'j') { const m = new RegExp(`${n}(?:(?!zł).){0,40}? (\\d{2,4}) g; (\\d+,\\d\\d) zł/kg(?! cena poza)`).exec(t); if (m) w = Math.round((zGr(m[2]) * Number(m[1])) / 1000); }
+    if (jak === 's') w = gr(new RegExp(`${n}(?:(?!cena standardowa|Cena|[.] [A-ZŻŚĆŁ]).){0,110}?cena standardowa:? ?(\\d+,\\d\\d)`).exec(t)?.[1]);
+    if (jak === 'r') w = gr(new RegExp(`${n}(?:(?!poza zestawem:|przed obniżką:|Napój|Pizza p).){0,170}?(?:cena poza zestawem:|Cena przed obniżką:|\\(cena regularna\\):) ?(\\d+,\\d\\d)`).exec(t)?.[1]);
+    if (jak === 'j') { const m = new RegExp(`${n}(?:(?!zł).){0,40}? (\\d{2,4}) g; (\\d+,\\d\\d) zł/kg(?! cena poza)`).exec(t); if (m) w = Math.round((gr(m[2]) * Number(m[1])) / 1000); }
     if (w) ceny.push({ siec: 'zabka', produktId: id, gr: w, zrodlo, data: dzis });
   }
   const promocje = [];
   if (/od poniedziałku do piątku w godzinach 6:00-10:00/.test(t)) for (const [id, n] of [['panini', 'Panini, różne rodzaje'], ['tost', 'Tosty, różne rodzaje']]) {
-    const w = zGr(new RegExp(`${n}[^z]{0,40}cena promocyjna 1 szt\\.: (\\d+,\\d\\d)`).exec(t)?.[1]);
+    const w = gr(new RegExp(`${n}[^z]{0,40}cena promocyjna 1 szt\\.: (\\d+,\\d\\d)`).exec(t)?.[1]);
     if (w) promocje.push({ siec: 'zabka', produktId: id, gr: w, warunek: 'pn-pt od 6 do 10', zrodlo, od, do: doD });
   }
   return { ofert: (t.match(/zł\/kg/g) ?? []).length, ceny, promocje };
@@ -156,12 +160,12 @@ export function zabka(tekst, dzis) {
 async function pobierzZabke(pobierz, dzis) {
   const nazwy = new Set();
   for (const s of ['promocyjna', 'spozywcza']) for (const m of (await pobierz(`https://www.zabka.pl/gazetka-${s}/`)).matchAll(/gazetka\.zabka\.pl\/([\w-]+)/g)) nazwy.add(m[1]);
-  const w = { ofert: 0, ceny: [], promocje: [] };
+  const w = pusty();
   for (const n of [...nazwy].slice(0, 8)) {
     const t = await pobierz(`https://gazetka.zabka.pl/${n}/spreads.json`).catch(() => null); // stare gazetki dają 404
     if (!t) continue;
     const x = zabka(JSON.parse(t).flatMap((s) => s.pages).map((p) => p.text ?? '').join(' ## '), dzis);
-    w.ofert += x.ofert; w.ceny.push(...x.ceny); w.promocje.push(...x.promocje);
+    dolicz(w, x);
   }
   return w;
 }
@@ -169,11 +173,11 @@ async function pobierzLidla(pobierz, dzis, znane) {
   const spis = await pobierz('https://www.lidl.pl/c/nasze-gazetki/s10008614');
   const nazwy = [...new Set([...spis.matchAll(/\/l\/pl\/gazetki\/([\w-]+)/g)].map((m) => m[1]))].filter((n) => /rewolucja|niskie-ceny/.test(n));
   if (!nazwy.length) throw new Error('nie ma teraz gazetki ze stałymi cenami');
-  const w = { ofert: 0, ceny: [], promocje: [] };
+  const w = pusty();
   for (const n of nazwy.slice(0, 4)) {
     const j = JSON.parse(await pobierz(`https://endpoints.leaflets.schwarz/v4/flyer?flyer_identifier=${n}&region_id=0&region_code=0`));
     const x = lidl(j.flyer ?? j, dzis, znane);
-    w.ofert += x.ofert; w.ceny.push(...x.ceny);
+    dolicz(w, x);
   }
   return w;
 }
