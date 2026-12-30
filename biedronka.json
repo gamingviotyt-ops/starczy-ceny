@@ -1,7 +1,8 @@
 {
  "przeczytane": [
   "/pl/press,id,j4awr9lpx,title,codziennie-niskie-ceny-p-oferta-od-22-12",
-  "/pl/press,id,j4jirysi1,title,codziennie-niskie-ceny-p-oferta-od-28-12"
+  "/pl/press,id,j4jirysi1,title,codziennie-niskie-ceny-p-oferta-od-28-12",
+  "/pl/press,id,j4l6pqng3,title,codziennie-niskie-ceny-p-oferta-od-30-12"
  ],
  "ceny": [
   {
@@ -104,29 +105,8 @@
   },
   {
    "siec": "biedronka",
-   "produktId": "schab",
-   "gr": 1595,
-   "zrodlo": "Gazetka Biedronki od 22.12",
-   "data": "2026-12-22"
-  },
-  {
-   "siec": "biedronka",
    "produktId": "soda",
    "gr": 149,
-   "zrodlo": "Gazetka Biedronki od 22.12",
-   "data": "2026-12-22"
-  },
-  {
-   "siec": "biedronka",
-   "produktId": "sushi",
-   "gr": 1049,
-   "zrodlo": "Gazetka Biedronki od 22.12",
-   "data": "2026-12-22"
-  },
-  {
-   "siec": "biedronka",
-   "produktId": "szynka-wieprzowa",
-   "gr": 1549,
    "zrodlo": "Gazetka Biedronki od 22.12",
    "data": "2026-12-22"
   },
@@ -153,20 +133,6 @@
   },
   {
    "siec": "biedronka",
-   "produktId": "awokado",
-   "gr": 699,
-   "zrodlo": "Gazetka Biedronki od 28.12",
-   "data": "2026-12-28"
-  },
-  {
-   "siec": "biedronka",
-   "produktId": "borowki",
-   "gr": 2299,
-   "zrodlo": "Gazetka Biedronki od 28.12",
-   "data": "2026-12-28"
-  },
-  {
-   "siec": "biedronka",
    "produktId": "cola-2l",
    "gr": 1095,
    "zrodlo": "Gazetka Biedronki od 28.12",
@@ -188,29 +154,8 @@
   },
   {
    "siec": "biedronka",
-   "produktId": "kiwi",
-   "gr": 249,
-   "zrodlo": "Gazetka Biedronki od 28.12",
-   "data": "2026-12-28"
-  },
-  {
-   "siec": "biedronka",
-   "produktId": "maslo",
-   "gr": 499,
-   "zrodlo": "Gazetka Biedronki od 28.12",
-   "data": "2026-12-28"
-  },
-  {
-   "siec": "biedronka",
    "produktId": "ogorki-konserwowe",
    "gr": 939,
-   "zrodlo": "Gazetka Biedronki od 28.12",
-   "data": "2026-12-28"
-  },
-  {
-   "siec": "biedronka",
-   "produktId": "parowki",
-   "gr": 599,
    "zrodlo": "Gazetka Biedronki od 28.12",
    "data": "2026-12-28"
   },
@@ -230,13 +175,6 @@
   },
   {
    "siec": "biedronka",
-   "produktId": "pomidory",
-   "gr": 2499,
-   "zrodlo": "Gazetka Biedronki od 28.12",
-   "data": "2026-12-28"
-  },
-  {
-   "siec": "biedronka",
    "produktId": "warzywa-patelnia",
    "gr": 699,
    "zrodlo": "Gazetka Biedronki od 28.12",
@@ -244,10 +182,80 @@
   },
   {
    "siec": "biedronka",
+   "produktId": "awokado",
+   "gr": 699,
+   "zrodlo": "Gazetka Biedronki od 30.12",
+   "data": "2026-12-30"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "banany",
+   "gr": 699,
+   "zrodlo": "Gazetka Biedronki od 30.12",
+   "data": "2026-12-30"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "borowki",
+   "gr": 2299,
+   "zrodlo": "Gazetka Biedronki od 30.12",
+   "data": "2026-12-30"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "kiwi",
+   "gr": 249,
+   "zrodlo": "Gazetka Biedronki od 30.12",
+   "data": "2026-12-30"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "maslo",
+   "gr": 499,
+   "zrodlo": "Gazetka Biedronki od 30.12",
+   "data": "2026-12-30"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "parowki",
+   "gr": 599,
+   "zrodlo": "Gazetka Biedronki od 30.12",
+   "data": "2026-12-30"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "pomidory",
+   "gr": 2499,
+   "zrodlo": "Gazetka Biedronki od 30.12",
+   "data": "2026-12-30"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "schab",
+   "gr": 1595,
+   "zrodlo": "Gazetka Biedronki od 30.12",
+   "data": "2026-12-30"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "sushi",
+   "gr": 1049,
+   "zrodlo": "Gazetka Biedronki od 30.12",
+   "data": "2026-12-30"
+  },
+  {
+   "siec": "biedronka",
+   "produktId": "szynka-wieprzowa",
+   "gr": 1549,
+   "zrodlo": "Gazetka Biedronki od 30.12",
+   "data": "2026-12-30"
+  },
+  {
+   "siec": "biedronka",
    "produktId": "ziemniaki",
    "gr": 199,
-   "zrodlo": "Gazetka Biedronki od 28.12",
-   "data": "2026-12-28"
+   "zrodlo": "Gazetka Biedronki od 30.12",
+   "data": "2026-12-30"
   }
  ]
 }
